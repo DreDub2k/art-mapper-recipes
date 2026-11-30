@@ -1,0 +1,18 @@
+{
+  "name": "ArtMapper Official Repo",
+  "version": "1.0.0",
+  "description": "Starter recipe repository for ArtMapper",
+  "author": "DreDub2k",
+  "last_updated": 1796044400000,
+  "systems": ["pf2e"],
+  "recipes": [
+    {
+      "id": "pf2e_monster_core",
+      "name": "Monster Core",
+      "description": "Includes monster token assets and associated mappings from Pathfinder Monster Core.",
+      "author": "ArtMapper",
+      "version": "1.0.0",
+      "url": "https://raw.githubusercontent.com/YOUR_USERNAME/artmapper-repo/main/recipes/monster_core_tokens.json"
+    }
+  ]
+}
