@@ -1,6 +1,6 @@
 {
   "record": {
-    "last_modified": 1796406569794,
+    "last_modified": 1796668587528,
     "created_at": 1796165308890,
     "id": "LkH8eSrm6GWvipsW",
     "name": "Monster Core",
@@ -709,6 +709,7 @@
   "images": {
     "98c5ef6b4522f8a47024405fd61d4c151239dfd874cc24f4cedc3fbb985341c2": {
       "full_hash": "98c5ef6b4522f8a47024405fd61d4c151239dfd874cc24f4cedc3fbb985341c2",
+      "name": "bogwid",
       "views": {
         "R6IJ3Zw2cN7vCJ21": {
           "type": "subject",
@@ -754,6 +755,7 @@
     },
     "247b7c72ecf27b47686505ee58dfb13428e371b09c81e7d0d8bd703e37c134b1": {
       "full_hash": "247b7c72ecf27b47686505ee58dfb13428e371b09c81e7d0d8bd703e37c134b1",
+      "name": "Megalodon",
       "views": {
         "cBEGcnIZS8kPejeW": {
           "type": "portrait",
@@ -796,6 +798,7 @@
     },
     "0197589bb40e0b0938da530a0d89ba616a3908b71f07e35e4cd3ac788b11e1da": {
       "full_hash": "0197589bb40e0b0938da530a0d89ba616a3908b71f07e35e4cd3ac788b11e1da",
+      "name": "leaf_leshy",
       "views": {
         "Nd9lp0Xji9fcPslt": {
           "type": "portrait",
@@ -833,6 +836,7 @@
     },
     "01c561efeca7c917545c0f13cd2532626ca4be5c17990e9750081c4f9d66861d": {
       "full_hash": "01c561efeca7c917545c0f13cd2532626ca4be5c17990e9750081c4f9d66861d",
+      "name": "sedacthy_marauder",
       "views": {
         "NjO89QQRYcgMbc3H": {
           "type": "portrait",
@@ -871,6 +875,7 @@
     },
     "d4bac8496bf451a031b457d39eb71d1e4b4f09bccf8c7355c5afb4d4689c5d89": {
       "full_hash": "d4bac8496bf451a031b457d39eb71d1e4b4f09bccf8c7355c5afb4d4689c5d89",
+      "name": "arbiter",
       "views": {
         "51LWWXwPwbhZZr4v": {
           "type": "portrait",
@@ -907,6 +912,7 @@
     },
     "66f088d94cea0284b858054025a72bff11bc3b422f767511069c70101c99f2e8": {
       "full_hash": "66f088d94cea0284b858054025a72bff11bc3b422f767511069c70101c99f2e8",
+      "name": "axiomite",
       "views": {
         "wF333ouWedgonUgr": {
           "type": "portrait",
@@ -944,6 +950,7 @@
     },
     "134de3d183923a1fe8508d0fb36ef7e0d57f36ddffa906893b430886dd0249e1": {
       "full_hash": "134de3d183923a1fe8508d0fb36ef7e0d57f36ddffa906893b430886dd0249e1",
+      "name": "akhana",
       "views": {
         "1nqNos4bDrhMr129": {
           "type": "portrait",
@@ -981,6 +988,7 @@
     },
     "7b5c00e319c0fcc4c30606af96555279399a0f3c21b2afbe1aa76ab0028f6ded": {
       "full_hash": "7b5c00e319c0fcc4c30606af96555279399a0f3c21b2afbe1aa76ab0028f6ded",
+      "name": "pleroma",
       "views": {
         "3S90ATfRYxJBYUce": {
           "type": "portrait",
@@ -1018,6 +1026,7 @@
     },
     "047cc513f98689eb820697a57e7d01340a37766a6fdf75a081d31d349553b290": {
       "full_hash": "047cc513f98689eb820697a57e7d01340a37766a6fdf75a081d31d349553b290",
+      "name": "ugothol",
       "views": {
         "4cml2wM1vhJexVoV": {
           "type": "portrait",
@@ -1054,6 +1063,7 @@
     },
     "0fd4f8b76135e331f437b9c06fcf1bd0ba6298f15642ca2bbd589687e0d4fb6d": {
       "full_hash": "0fd4f8b76135e331f437b9c06fcf1bd0ba6298f15642ca2bbd589687e0d4fb6d",
+      "name": "vidileth",
       "views": {
         "3DhjwXH1rz7Cwk3Z": {
           "type": "portrait",
@@ -1090,6 +1100,7 @@
     },
     "ceb78d7c9bdb00a2492fad9074d7a9d40f9dba08228131fcef7ead7aab6c2e64": {
       "full_hash": "ceb78d7c9bdb00a2492fad9074d7a9d40f9dba08228131fcef7ead7aab6c2e64",
+      "name": "cassisian",
       "views": {
         "koSpZmkRqSAkxo4r": {
           "type": "portrait",
@@ -1127,6 +1138,7 @@
     },
     "89b0e67d9a0c7aed9ea742dc7606add11b466f2d882cf616e2b61c5af9669e27": {
       "full_hash": "89b0e67d9a0c7aed9ea742dc7606add11b466f2d882cf616e2b61c5af9669e27",
+      "name": "",
       "views": {
         "ZFkzsLQODUxOfDIV": {
           "type": "portrait",
@@ -1164,6 +1176,7 @@
     },
     "8b7bb2c3f0035d2bf8eb5e856ca7f094bfdc4acf220f6ec82be4efacdcd3ec3e": {
       "full_hash": "8b7bb2c3f0035d2bf8eb5e856ca7f094bfdc4acf220f6ec82be4efacdcd3ec3e",
+      "name": "balisse",
       "views": {
         "OWasdN2U7VN3qLCJ": {
           "type": "portrait",
@@ -1201,6 +1214,7 @@
     },
     "e5c075bfa91978b795322334589729072f6d244d3a6f03c624d3ee527240bcf6": {
       "full_hash": "e5c075bfa91978b795322334589729072f6d244d3a6f03c624d3ee527240bcf6",
+      "name": "tabellia",
       "views": {
         "qUGhz6GVswQ1mVPd": {
           "type": "portrait",
@@ -1239,6 +1253,7 @@
     },
     "120be3a6a7fcef556409dc1e1aab58af79dc22e7ded60060fdaa5879705521cf": {
       "full_hash": "120be3a6a7fcef556409dc1e1aab58af79dc22e7ded60060fdaa5879705521cf",
+      "name": "animated_broom",
       "views": {
         "To21locUxJru9pte": {
           "type": "portrait",
@@ -1276,6 +1291,7 @@
     },
     "ab24cd5f1ed797606b961412145b5ea9c27fdaa7aea27a075d5c7c55ae9e975f": {
       "full_hash": "ab24cd5f1ed797606b961412145b5ea9c27fdaa7aea27a075d5c7c55ae9e975f",
+      "name": "giant_animated_statue",
       "views": {
         "74uQfGmFz4LUDcY6": {
           "type": "portrait",
@@ -1312,6 +1328,7 @@
     },
     "5549fbdf17e06174fe1ee2b2b8d85c507bb6d5594c97b41db231cae0a1e4fe0f": {
       "full_hash": "5549fbdf17e06174fe1ee2b2b8d85c507bb6d5594c97b41db231cae0a1e4fe0f",
+      "name": "ankhrav",
       "views": {
         "jvDtVP2w6FOEyFPz": {
           "type": "portrait",
@@ -1350,6 +1367,7 @@
     },
     "59e6dd44eb65595850032743a71d59aa100154c89e7ed2b78024d279176ab7ce": {
       "full_hash": "59e6dd44eb65595850032743a71d59aa100154c89e7ed2b78024d279176ab7ce",
+      "name": "giant_ant",
       "views": {
         "RggLMvOjMwuoaSUz": {
           "type": "portrait",
@@ -1392,6 +1410,7 @@
     },
     "4d5ec72b170a65bdfc5762b3b7257e63a63b072f0c4ab6432ab66896908e8914": {
       "full_hash": "4d5ec72b170a65bdfc5762b3b7257e63a63b072f0c4ab6432ab66896908e8914",
+      "name": "aolaz",
       "views": {
         "a5sOkKaUyMx2PztH": {
           "type": "portrait",
@@ -1427,6 +1446,7 @@
     },
     "e4331aa8ab4339a6cf074a30bfb3c341a58dd741e6e35f1997c98b001933f579": {
       "full_hash": "e4331aa8ab4339a6cf074a30bfb3c341a58dd741e6e35f1997c98b001933f579",
+      "name": "megaprimatus",
       "views": {
         "FzVI4jA6w2pOO3Dw": {
           "type": "portrait",
@@ -1463,6 +1483,7 @@
     },
     "c0a0650de1ea9031ffa30b4c874cd69c7e0c03919a2bab1c0de3829574be3938": {
       "full_hash": "c0a0650de1ea9031ffa30b4c874cd69c7e0c03919a2bab1c0de3829574be3938",
+      "name": "arboreal_warden",
       "views": {
         "PTSyLaYY5zlhmUie": {
           "type": "portrait",
@@ -1499,6 +1520,7 @@
     },
     "056da419117a0b3cc00dabb03854d60a094dd12dc13e1d65de84eb5f3ec80231": {
       "full_hash": "056da419117a0b3cc00dabb03854d60a094dd12dc13e1d65de84eb5f3ec80231",
+      "name": "arboreal_regent",
       "views": {
         "4ReOn5aRi0JRwaoF": {
           "type": "portrait",
@@ -1535,6 +1557,7 @@
     },
     "20775a3c7295f3ad1eb4639694f18e14c6de0206415acaced6ba738fe60a13da": {
       "full_hash": "20775a3c7295f3ad1eb4639694f18e14c6de0206415acaced6ba738fe60a13da",
+      "name": "zoaem",
       "views": {
         "rk8thNmjkTzVj2Bh": {
           "type": "portrait",
@@ -1572,6 +1595,7 @@
     },
     "4583cde5ca58241249d0d707709a2f5fa54e9516e87301b8a2c25ab7a4154e97": {
       "full_hash": "4583cde5ca58241249d0d707709a2f5fa54e9516e87301b8a2c25ab7a4154e97",
+      "name": "qarna",
       "views": {
         "63Br5UKUdND0aEgT": {
           "type": "portrait",
@@ -1610,6 +1634,7 @@
     },
     "3eedc5b6652c1dfe8a19899f3f98fab123ab6b7984a49ab4f0691a5da2f3bee2": {
       "full_hash": "3eedc5b6652c1dfe8a19899f3f98fab123ab6b7984a49ab4f0691a5da2f3bee2",
+      "name": "aesra",
       "views": {
         "FhIm6OfSyxFW6sRH": {
           "type": "portrait",
@@ -1648,6 +1673,7 @@
     },
     "ded72735c250bed358a08d2d715b2d7ebf0f50fa99c02c82b7f72230f3462318": {
       "full_hash": "ded72735c250bed358a08d2d715b2d7ebf0f50fa99c02c82b7f72230f3462318",
+      "name": "rekhep",
       "views": {
         "jankm4Lg43m37zOs": {
           "type": "portrait",
@@ -1685,6 +1711,7 @@
     },
     "6c8be22f4bd0c79445a67966aca66bb07090d1203756d305a43d963209f8d01d": {
       "full_hash": "6c8be22f4bd0c79445a67966aca66bb07090d1203756d305a43d963209f8d01d",
+      "name": "athamaru_hunter",
       "views": {
         "oJIokDZMQkBHyu4r": {
           "type": "portrait",
@@ -1723,6 +1750,7 @@
     },
     "b4e4b57c8d2e0ceebd19624730ce882ded03fc07fa5181f5029d90fe6c8668d3": {
       "full_hash": "b4e4b57c8d2e0ceebd19624730ce882ded03fc07fa5181f5029d90fe6c8668d3",
+      "name": "azarketi_tide_tamer",
       "views": {
         "BFN4iEHlpLjY7xgb": {
           "type": "portrait",
@@ -1761,6 +1789,7 @@
     },
     "f9adde1f826ed7d56dd5937d91c445df6d5c02518723a8694527a6085950337a": {
       "full_hash": "f9adde1f826ed7d56dd5937d91c445df6d5c02518723a8694527a6085950337a",
+      "name": "lyrakien",
       "views": {
         "MaSy1lC2cpWI9nrw": {
           "type": "portrait",
@@ -1799,6 +1828,7 @@
     },
     "99341dd4d24ca153db52f7a7f3cafddeca8f3c608897bd64e72f8ea33eca2210": {
       "full_hash": "99341dd4d24ca153db52f7a7f3cafddeca8f3c608897bd64e72f8ea33eca2210",
+      "name": "gancanagh",
       "views": {
         "kp7cbDwzgajG8lfr": {
           "type": "portrait",
@@ -1837,6 +1867,7 @@
     },
     "710c97fed10ce55eb8262d8df93245b9f977ac840a14384cefec722df3997132": {
       "full_hash": "710c97fed10ce55eb8262d8df93245b9f977ac840a14384cefec722df3997132",
+      "name": "kanya",
       "views": {
         "amZaEYuKbMTFzZIH": {
           "type": "portrait",
@@ -1875,6 +1906,7 @@
     },
     "58d3f0a9760a32c008241f6398a2ce9825183f4f0a804a0b55e67444b601ad5b": {
       "full_hash": "58d3f0a9760a32c008241f6398a2ce9825183f4f0a804a0b55e67444b601ad5b",
+      "name": "aeolaeka",
       "views": {
         "bcVaN4bYv1wQsTzD": {
           "type": "portrait",
@@ -1917,6 +1949,7 @@
     },
     "62fa6cf1bee427c0e4905d6c4f931913149749c54e1b573a2463d692dc82a035": {
       "full_hash": "62fa6cf1bee427c0e4905d6c4f931913149749c54e1b573a2463d692dc82a035",
+      "name": "bandersnatch",
       "views": {
         "xzmmHGYXpA2UnISr": {
           "type": "portrait",
@@ -1954,6 +1987,7 @@
     },
     "1053544611e3c77b26a6d7311db94db9110083aa39030dfe3db9b8e6d479e1ca": {
       "full_hash": "1053544611e3c77b26a6d7311db94db9110083aa39030dfe3db9b8e6d479e1ca",
+      "name": "banshee",
       "views": {
         "MHe9ighYzNRrDy7Y": {
           "type": "portrait",
@@ -1992,6 +2026,7 @@
     },
     "e93ddcf9c578ffa7170debdb7b07b23bc64be18429046ffaac36e81fe156c975": {
       "full_hash": "e93ddcf9c578ffa7170debdb7b07b23bc64be18429046ffaac36e81fe156c975",
+      "name": "barghest",
       "views": {
         "7Ew6nubJNB24VytJ": {
           "type": "portrait",
@@ -2032,6 +2067,7 @@
     },
     "763e4d84f4dfb8b686350bdefefb4bae1d531e9651af88b316cb956044f4a62c": {
       "full_hash": "763e4d84f4dfb8b686350bdefefb4bae1d531e9651af88b316cb956044f4a62c",
+      "name": "basilisk",
       "views": {
         "3uxop5FMI2w57K2c": {
           "type": "portrait",
@@ -2068,6 +2104,7 @@
     },
     "481d94c35af5c995374747131b903715c95a4da2e712eb08b707f36d36a1cc7f": {
       "full_hash": "481d94c35af5c995374747131b903715c95a4da2e712eb08b707f36d36a1cc7f",
+      "name": "vampire_bat_swarm",
       "views": {
         "rYpUnAC82tpOAVFA": {
           "type": "portrait",
@@ -2104,6 +2141,7 @@
     },
     "460493d44cd2375061d27ee91b266aac9dddcfa85f41a79719762a15493a6399": {
       "full_hash": "460493d44cd2375061d27ee91b266aac9dddcfa85f41a79719762a15493a6399",
+      "name": "cave_bear",
       "views": {
         "p1ClsYXFl1skwRYv": {
           "type": "portrait",
@@ -2141,6 +2179,7 @@
     },
     "2e77346c56d88ac3dfeeec56198c4ac2f4d66c6968c62b4e51830a02cb9ba9de": {
       "full_hash": "2e77346c56d88ac3dfeeec56198c4ac2f4d66c6968c62b4e51830a02cb9ba9de",
+      "name": "flash_beetle",
       "views": {
         "slYIzTWEMd9scZAj": {
           "type": "portrait",
@@ -2177,6 +2216,7 @@
     },
     "38f06d22d6a122a2701ddc3012deabe2d9e0f15e81030b0f620dfb3e37443e79": {
       "full_hash": "38f06d22d6a122a2701ddc3012deabe2d9e0f15e81030b0f620dfb3e37443e79",
+      "name": "boar",
       "views": {
         "xXkzcStiOcarbeXw": {
           "type": "portrait",
@@ -2213,6 +2253,7 @@
     },
     "4b3d38d3e62dead3da34dc2b84dd30c220b9db808481f099ecb5c43b0747e487": {
       "full_hash": "4b3d38d3e62dead3da34dc2b84dd30c220b9db808481f099ecb5c43b0747e487",
+      "name": "boggard_warrior",
       "views": {
         "dDQGDGDIZT4eSAQ1": {
           "type": "portrait",
@@ -2251,6 +2292,7 @@
     },
     "21b1fa979c9c9a74324ea7dca86fb28f5a5d0af3cfc04ceb2d9c2dd6de9c00f8": {
       "full_hash": "21b1fa979c9c9a74324ea7dca86fb28f5a5d0af3cfc04ceb2d9c2dd6de9c00f8",
+      "name": "boggard_swampseer",
       "views": {
         "ZVcAUpgEH3jJH7VU": {
           "type": "portrait",
@@ -2291,6 +2333,7 @@
     },
     "024aefcf8714f0fb09ac791adb1a8a0a0bf23e2bdddb1978010b7986ea9640a5": {
       "full_hash": "024aefcf8714f0fb09ac791adb1a8a0a0bf23e2bdddb1978010b7986ea9640a5",
+      "name": "bugbear_prowler",
       "views": {
         "0Cz5oy67ltlrnwk2": {
           "type": "portrait",
@@ -2328,6 +2371,7 @@
     },
     "1c42f96166b800a0d97f495400b49185487bc82d444d900d54a0888bd4c19d47": {
       "full_hash": "1c42f96166b800a0d97f495400b49185487bc82d444d900d54a0888bd4c19d47",
+      "name": "caligni_dancer",
       "views": {
         "NnmKHNhWIj84GigY": {
           "type": "portrait",
@@ -2366,6 +2410,7 @@
     },
     "7fe83f379b33f8e42aba8dde4024e62d26ba5390431d3dc8db503eae4522e9f5": {
       "full_hash": "7fe83f379b33f8e42aba8dde4024e62d26ba5390431d3dc8db503eae4522e9f5",
+      "name": "caligni_skulker",
       "views": {
         "sV1ZiOaAm5XJPO2E": {
           "type": "portrait",
@@ -2404,6 +2449,7 @@
     },
     "e61de0085f4819387857db7e3dfe43ec641dbf82ad63592f028cb3b9330599d5": {
       "full_hash": "e61de0085f4819387857db7e3dfe43ec641dbf82ad63592f028cb3b9330599d5",
+      "name": "lion",
       "views": {
         "VdujFtRafiLmfLB4": {
           "type": "portrait",
@@ -2440,6 +2486,7 @@
     },
     "edc7c7bcf1e340ce4f64b157fe2ba1b648084a6a8b42024aea2454119efe3b1e": {
       "full_hash": "edc7c7bcf1e340ce4f64b157fe2ba1b648084a6a8b42024aea2454119efe3b1e",
+      "name": "smilodon",
       "views": {
         "FoPJRBxzcFDHb87u": {
           "type": "portrait",
@@ -2476,6 +2523,7 @@
     },
     "4e927d3b44b4a2b47540ea40a91ac01e64fed79fb89aa56e0a8a1c52e25916a8": {
       "full_hash": "4e927d3b44b4a2b47540ea40a91ac01e64fed79fb89aa56e0a8a1c52e25916a8",
+      "name": "catfolk_pouncer",
       "views": {
         "uK5ztZeK3Dlx0rTt": {
           "type": "portrait",
@@ -2513,6 +2561,7 @@
     },
     "e43bfddb7212285bf489099dfcdbe6972f06ea9a08bd618bd3f66a024936b924": {
       "full_hash": "e43bfddb7212285bf489099dfcdbe6972f06ea9a08bd618bd3f66a024936b924",
+      "name": "cauthooj",
       "views": {
         "ofS0u6ZirTVTyBX3": {
           "type": "portrait",
@@ -2550,6 +2599,7 @@
     },
     "57f71152bd113bdfb2faace15523cc036107294b84706f9f2b0d1b78d9f3089f": {
       "full_hash": "57f71152bd113bdfb2faace15523cc036107294b84706f9f2b0d1b78d9f3089f",
+      "name": "cave_worm",
       "views": {
         "rogu3OFf8iMVlR3F": {
           "type": "portrait",
@@ -2586,6 +2636,7 @@
     },
     "c5cc8eddf2f8a71bf4977c308466db7850c2a95194a0b7e55f9e7ce8ea07634b": {
       "full_hash": "c5cc8eddf2f8a71bf4977c308466db7850c2a95194a0b7e55f9e7ce8ea07634b",
+      "name": "benthic_worm",
       "views": {
         "VuLuAYcDhgMdhmXh": {
           "type": "portrait",
@@ -2623,6 +2674,7 @@
     },
     "de10852d9642aff3d480adaf4aa3eb0181c5ef9fbc2fdea93e5d2fe22cb1b725": {
       "full_hash": "de10852d9642aff3d480adaf4aa3eb0181c5ef9fbc2fdea93e5d2fe22cb1b725",
+      "name": "magma_worm",
       "views": {
         "Wzz6vluWBJipCIk9": {
           "type": "portrait",
@@ -2660,6 +2712,7 @@
     },
     "313948b0a31b746d4401e892419ded62c612bed13a380b470cfbca2f4618f0f2": {
       "full_hash": "313948b0a31b746d4401e892419ded62c612bed13a380b470cfbca2f4618f0f2",
+      "name": "centaur_herbalist",
       "views": {
         "fmrdlnvbZniArBDw": {
           "type": "portrait",
@@ -2698,6 +2751,7 @@
     },
     "1f44cb96c4cecc1a64c6a631751f387899896c221fe18dd04c34a61b8d39bb0c": {
       "full_hash": "1f44cb96c4cecc1a64c6a631751f387899896c221fe18dd04c34a61b8d39bb0c",
+      "name": "giant_centipede",
       "views": {
         "Eqv4YylIa1zEORDM": {
           "type": "portrait",
@@ -2734,6 +2788,7 @@
     },
     "b2980c7477808488016322761c3300318545dc8b960cbbf740b75c20c1b2a348": {
       "full_hash": "b2980c7477808488016322761c3300318545dc8b960cbbf740b75c20c1b2a348",
+      "name": "",
       "views": {
         "TlxcoXYhk2awfWir": {
           "type": "portrait",
@@ -2772,6 +2827,7 @@
     },
     "1a541ec66ec8ba168a1a77eaf21b74fa8da835f08416762e89937cf4918c4000": {
       "full_hash": "1a541ec66ec8ba168a1a77eaf21b74fa8da835f08416762e89937cf4918c4000",
+      "name": "charnel_creation",
       "views": {
         "QL1v7uIuxOkPSswR": {
           "type": "portrait",
@@ -2809,6 +2865,7 @@
     },
     "5707174628da148537a184e916aa0bb800c7a1e3f8a9f33b9e9ef80c4bce6e93": {
       "full_hash": "5707174628da148537a184e916aa0bb800c7a1e3f8a9f33b9e9ef80c4bce6e93",
+      "name": "chimera",
       "views": {
         "MmMsXIniINP1nZEL": {
           "type": "portrait",
@@ -2849,6 +2906,7 @@
     },
     "9d073a610cbd24b6a4d14eceabd364afeb5ebed40f7166715552ce8495cb1c78": {
       "full_hash": "9d073a610cbd24b6a4d14eceabd364afeb5ebed40f7166715552ce8495cb1c78",
+      "name": "chupacabra",
       "views": {
         "LQmjACuBzZLM2bKy": {
           "type": "portrait",
@@ -2885,6 +2943,7 @@
     },
     "4b9ccd2a6e0b4c3ede01bd3578eb047f5e767cd93f9714f28734dc00af484c6b": {
       "full_hash": "4b9ccd2a6e0b4c3ede01bd3578eb047f5e767cd93f9714f28734dc00af484c6b",
+      "name": "clay_effigy",
       "views": {
         "zAGp54EAAEh66PeS": {
           "type": "portrait",
@@ -2922,6 +2981,7 @@
     },
     "35824ee3afaee3e07758a27a0b1a1909c483c45a73f4df6a0b30e2b43e41ad0b": {
       "full_hash": "35824ee3afaee3e07758a27a0b1a1909c483c45a73f4df6a0b30e2b43e41ad0b",
+      "name": "coatl",
       "views": {
         "mCoZ6t0s1x0rJERJ": {
           "type": "portrait",
@@ -2963,6 +3023,7 @@
     },
     "32ee52e674baf808601ab2b18630543f5ae6fb38e8585d4ff1663413d6c02fbc": {
       "full_hash": "32ee52e674baf808601ab2b18630543f5ae6fb38e8585d4ff1663413d6c02fbc",
+      "name": "cockatrice",
       "views": {
         "YI77lBFBLcW2FaVa": {
           "type": "portrait",
@@ -2999,6 +3060,7 @@
     },
     "bc1a139714fa8cd2cce9ac17ee8264a7d48160aefa50251ae5fd9c97054c3a17": {
       "full_hash": "bc1a139714fa8cd2cce9ac17ee8264a7d48160aefa50251ae5fd9c97054c3a17",
+      "name": "con_rit",
       "views": {
         "kDYeLVR7LXx47P8G": {
           "type": "portrait",
@@ -3035,6 +3097,7 @@
     },
     "793356a682c0649c43feb3dc38a68d5afc48fc91d6382e4e78159a4065da545c": {
       "full_hash": "793356a682c0649c43feb3dc38a68d5afc48fc91d6382e4e78159a4065da545c",
+      "name": "crawling_hand",
       "views": {
         "VYKflnm2bnPR7ubA": {
           "type": "portrait",
@@ -3072,6 +3135,7 @@
     },
     "19fad60df5cb0072cb612c0d00714fe684c0a00bba5e2ff2bdee8968c295b0e8": {
       "full_hash": "19fad60df5cb0072cb612c0d00714fe684c0a00bba5e2ff2bdee8968c295b0e8",
+      "name": "crocodile",
       "views": {
         "O9e3TnWtFat0ORmH": {
           "type": "portrait",
@@ -3107,6 +3171,7 @@
     },
     "174bf9d44a6720be28cdf47415be8809272140ab00f0e9f22a59e604959be217": {
       "full_hash": "174bf9d44a6720be28cdf47415be8809272140ab00f0e9f22a59e604959be217",
+      "name": "cyclops",
       "views": {
         "8WT7R6NGzfu5gmnK": {
           "type": "portrait",
@@ -3144,6 +3209,7 @@
     },
     "2fdc970098cf41abc1dd82eba37ca80380b9c3a6e4d32cab8ff26206076cac4a": {
       "full_hash": "2fdc970098cf41abc1dd82eba37ca80380b9c3a6e4d32cab8ff26206076cac4a",
+      "name": "great_cyclops",
       "views": {
         "2tPz7f584Ufs9R93": {
           "type": "portrait",
@@ -3181,6 +3247,7 @@
     },
     "d6aa4ee4dce691d1f7c23db5b49256ca912867042f7801347bd9fd005312e0a7": {
       "full_hash": "d6aa4ee4dce691d1f7c23db5b49256ca912867042f7801347bd9fd005312e0a7",
+      "name": "cacodaemon",
       "views": {
         "T7LPAVi7lwbyGXh9": {
           "type": "portrait",
@@ -3218,6 +3285,7 @@
     },
     "7cf161fd731354e1dbef4da547cb856d7a93fc611938f6f9082b336bcced7bc6": {
       "full_hash": "7cf161fd731354e1dbef4da547cb856d7a93fc611938f6f9082b336bcced7bc6",
+      "name": "venedaemon",
       "views": {
         "BleXK6NsTLUTKaBN": {
           "type": "portrait",
@@ -3256,6 +3324,7 @@
     },
     "b285a47b84df38913762220f5163b89c378d7a9923359e2ea2d63363cc7d4279": {
       "full_hash": "b285a47b84df38913762220f5163b89c378d7a9923359e2ea2d63363cc7d4279",
+      "name": "leukodaemon",
       "views": {
         "28XwxLZoToWgmGrm": {
           "type": "portrait",
@@ -3294,6 +3363,7 @@
     },
     "20c79e0ebbaec4384060ee70c568e803aeac0ffe2e94e08dc1dc9c220ce8a114": {
       "full_hash": "20c79e0ebbaec4384060ee70c568e803aeac0ffe2e94e08dc1dc9c220ce8a114",
+      "name": "astradaemon",
       "views": {
         "YKc9SMKntceoAWas": {
           "type": "portrait",
@@ -3332,6 +3402,7 @@
     },
     "2cf9539b81ddbf0a8561a201acc7ea5844ac3ddea12ca1c2db30442387f4cb98": {
       "full_hash": "2cf9539b81ddbf0a8561a201acc7ea5844ac3ddea12ca1c2db30442387f4cb98",
+      "name": "pusk",
       "views": {
         "Z38yX38rm3rmKHFI": {
           "type": "portrait",
@@ -3370,6 +3441,7 @@
     },
     "1ab4e9751d16962e0c3e065149797395f0e304570774f9948892cb6f772c954c": {
       "full_hash": "1ab4e9751d16962e0c3e065149797395f0e304570774f9948892cb6f772c954c",
+      "name": "brimorak",
       "views": {
         "O7S412tJF5OzmEQH": {
           "type": "portrait",
@@ -3408,6 +3480,7 @@
     },
     "8ad09f0292f99b0baeef43585bb0ff5dd702a9bcec45777a2f5be45f0c91ccaa": {
       "full_hash": "8ad09f0292f99b0baeef43585bb0ff5dd702a9bcec45777a2f5be45f0c91ccaa",
+      "name": "succubus",
       "views": {
         "rQJvd8eWcZYLyLXh": {
           "type": "portrait",
@@ -3446,6 +3519,7 @@
     },
     "229a5c16c63f70bbd09276bded8989813163ccc2b719bde2d1d57072eda72ce8": {
       "full_hash": "229a5c16c63f70bbd09276bded8989813163ccc2b719bde2d1d57072eda72ce8",
+      "name": "omox",
       "views": {
         "pZohCNqVrDY825sp": {
           "type": "portrait",
@@ -3485,6 +3559,7 @@
     },
     "22adfcf630671c5289d6e3a1f535e9f40b6096a616c739758c5fe3e94f8980aa": {
       "full_hash": "22adfcf630671c5289d6e3a1f535e9f40b6096a616c739758c5fe3e94f8980aa",
+      "name": "seraptis",
       "views": {
         "E2PnV7558nU624mI": {
           "type": "portrait",
@@ -3523,6 +3598,7 @@
     },
     "a67bc75800d3e307be50004850b9fe32a42ee195f796fd5dca00400f4c5e18ea": {
       "full_hash": "a67bc75800d3e307be50004850b9fe32a42ee195f796fd5dca00400f4c5e18ea",
+      "name": "shemhazian",
       "views": {
         "MFZ8WOb105xKsynJ": {
           "type": "portrait",
@@ -3561,6 +3637,7 @@
     },
     "fb02da9703330a430d218b2800d9eae049bc1a4be3c76c22ad18906773f4a65c": {
       "full_hash": "fb02da9703330a430d218b2800d9eae049bc1a4be3c76c22ad18906773f4a65c",
+      "name": "vrolikai",
       "views": {
         "xsMiaSLeItJlMtEX": {
           "type": "portrait",
@@ -3598,6 +3675,7 @@
     },
     "8ed997be4c83771851dabf4e2cb882e557d9c14ffeb9a10d4edfd62d533cf7bb": {
       "full_hash": "8ed997be4c83771851dabf4e2cb882e557d9c14ffeb9a10d4edfd62d533cf7bb",
+      "name": "dero_stalker",
       "views": {
         "owNbdSOdWi1LVAaQ": {
           "type": "portrait",
@@ -3634,6 +3712,7 @@
     },
     "077cf379ed1de539b8284031b2df211eccc2b1eb2f3952779f216fdbd6c5694a": {
       "full_hash": "077cf379ed1de539b8284031b2df211eccc2b1eb2f3952779f216fdbd6c5694a",
+      "name": "dero_strangler",
       "views": {
         "mJGLWMGZNeanwXRQ": {
           "type": "portrait",
@@ -3671,6 +3750,7 @@
     },
     "9924d6cdbb9d2389b6f5d0170609687bc35c084cda7e711aeabf5d34d91a7cd9": {
       "full_hash": "9924d6cdbb9d2389b6f5d0170609687bc35c084cda7e711aeabf5d34d91a7cd9",
+      "name": "ort",
       "views": {
         "ymOOzs46rkQvjxL6": {
           "type": "portrait",
@@ -3709,6 +3789,7 @@
     },
     "7493c24a22a75c59f437bd4cf60ed7417efa255f4eb9bf8a4a1aa251cc68c60d": {
       "full_hash": "7493c24a22a75c59f437bd4cf60ed7417efa255f4eb9bf8a4a1aa251cc68c60d",
+      "name": "vordine",
       "views": {
         "bIG8mzSbGkCTtVZV": {
           "type": "portrait",
@@ -3747,6 +3828,7 @@
     },
     "55b452e3218ab5e65eceba168815c27a1fc0a8b183b0562f5e913860d7b75ca9": {
       "full_hash": "55b452e3218ab5e65eceba168815c27a1fc0a8b183b0562f5e913860d7b75ca9",
+      "name": "coarti",
       "views": {
         "CQAujFTzHyReCLHg": {
           "type": "portrait",
@@ -3792,6 +3874,7 @@
     },
     "6f851d8199dbe3e6499692faa3b5a4ab3c4e1d8c38964dcf59d943d612b7f58c": {
       "full_hash": "6f851d8199dbe3e6499692faa3b5a4ab3c4e1d8c38964dcf59d943d612b7f58c",
+      "name": "sarglagon",
       "views": {
         "VgJeN81DKprUFPig": {
           "type": "portrait",
@@ -3831,6 +3914,7 @@
     },
     "ebb588018a26331287cd59be99514d40871f56908d49a3661c2a07b272dd3d2b": {
       "full_hash": "ebb588018a26331287cd59be99514d40871f56908d49a3661c2a07b272dd3d2b",
+      "name": "phistophilus",
       "views": {
         "jd43KZHK7o2VuOaA": {
           "type": "portrait",
@@ -3870,6 +3954,7 @@
     },
     "5cde34a55ac1eba80e096114c18f52beafb96131c366cf031fe74a9c423dae07": {
       "full_hash": "5cde34a55ac1eba80e096114c18f52beafb96131c366cf031fe74a9c423dae07",
+      "name": "gylou",
       "views": {
         "pVWvpRJ6vWcdddcv": {
           "type": "portrait",
@@ -3908,6 +3993,7 @@
     },
     "2d44ede4a88572697b2b352ffea4ffc87f76c765d1a9a5c6af47c377222e24b1": {
       "full_hash": "2d44ede4a88572697b2b352ffea4ffc87f76c765d1a9a5c6af47c377222e24b1",
+      "name": "nessari",
       "views": {
         "3ks1kBs0q2RGlyjh": {
           "type": "portrait",
@@ -3946,6 +4032,7 @@
     },
     "a0a73e1ab119974a61187084a320d5e1328ed8b715c546511301257bfbd28e55": {
       "full_hash": "a0a73e1ab119974a61187084a320d5e1328ed8b715c546511301257bfbd28e55",
+      "name": "dezullon",
       "views": {
         "QCwlaUsuzSCDkqze": {
           "type": "portrait",
@@ -3982,6 +4069,7 @@
     },
     "feb322d108c556b9adb4c4f033a2928983a23423a362ec6ad3acd3bcf4b3d549": {
       "full_hash": "feb322d108c556b9adb4c4f033a2928983a23423a362ec6ad3acd3bcf4b3d549",
+      "name": "dhampir_wizard",
       "views": {
         "hj4gC7mxhV0HEQ0C": {
           "type": "portrait",
@@ -4020,6 +4108,7 @@
     },
     "03f6d4bcc1403a8db67dc86b116bcc018c1a53c419a8f1aa399457b15e1f4977": {
       "full_hash": "03f6d4bcc1403a8db67dc86b116bcc018c1a53c419a8f1aa399457b15e1f4977",
+      "name": "deinonychus",
       "views": {
         "skhyMuHinbroI72g": {
           "type": "portrait",
@@ -4057,6 +4146,7 @@
     },
     "23d858a643f6dd1f88b24aa543c10b8d780f5f0ae6bf7587cfcdb2691b556fd7": {
       "full_hash": "23d858a643f6dd1f88b24aa543c10b8d780f5f0ae6bf7587cfcdb2691b556fd7",
+      "name": "pachycephalosaurus",
       "views": {
         "LbMxQLdWDgThmhi2": {
           "type": "portrait",
@@ -4094,6 +4184,7 @@
     },
     "1410716c13cc213b0ecf51ee7f4c1ca6faa97dc9709c595ee0e078856aac9ebb": {
       "full_hash": "1410716c13cc213b0ecf51ee7f4c1ca6faa97dc9709c595ee0e078856aac9ebb",
+      "name": "stegosaurus",
       "views": {
         "9q7Tb1urfbcC5EpM": {
           "type": "portrait",
@@ -4131,6 +4222,7 @@
     },
     "0a6a4de94fa53448f38b57345d5b846d50fabd7e3973ad3c882dd1557e1d76ff": {
       "full_hash": "0a6a4de94fa53448f38b57345d5b846d50fabd7e3973ad3c882dd1557e1d76ff",
+      "name": "triceratops",
       "views": {
         "tGvlI69i3u7c6JSR": {
           "type": "portrait",
@@ -4169,6 +4261,7 @@
     },
     "0a38389d62d4618a3e621bc6387395f199d587822bcda4a8050839cf89c1ccca": {
       "full_hash": "0a38389d62d4618a3e621bc6387395f199d587822bcda4a8050839cf89c1ccca",
+      "name": "brontosaurus",
       "views": {
         "vsDQskZSxIMKb195": {
           "type": "portrait",
@@ -4205,6 +4298,7 @@
     },
     "f04127fe4249cc8ce88033d2bc6eebcf6392c2f899dea552aca8b3521e9f36cb": {
       "full_hash": "f04127fe4249cc8ce88033d2bc6eebcf6392c2f899dea552aca8b3521e9f36cb",
+      "name": "tyrannosaurus",
       "views": {
         "HtXsrdo4AYc3DkYl": {
           "type": "portrait",
@@ -4242,6 +4336,7 @@
     },
     "16727a0b4732510de0957f92024bcc916c32633c77bc9083ac5c2400cc796983": {
       "full_hash": "16727a0b4732510de0957f92024bcc916c32633c77bc9083ac5c2400cc796983",
+      "name": "riding_dog",
       "views": {
         "BoV0Y7vJat5SZIXY": {
           "type": "portrait",
@@ -4278,6 +4373,7 @@
     },
     "5858ab37551404eedf6f62771f459b2c1a6f0b698bff5a5f646aa6ef46140f56": {
       "full_hash": "5858ab37551404eedf6f62771f459b2c1a6f0b698bff5a5f646aa6ef46140f56",
+      "name": "orca",
       "views": {
         "Je08qrHLu0AsWho6": {
           "type": "portrait",
@@ -4314,6 +4410,7 @@
     },
     "a21336d56ca53d2a8d01612d5afa27099843ce36967142982c9a10f60aa5e14e": {
       "full_hash": "a21336d56ca53d2a8d01612d5afa27099843ce36967142982c9a10f60aa5e14e",
+      "name": "rhu_chalik",
       "views": {
         "zMuYwUjBh47rTztR": {
           "type": "portrait",
@@ -4350,6 +4447,7 @@
     },
     "2e9064fad92456deeb9082e84483cb669e3110881a1e371c8414a5a15d2205e9": {
       "full_hash": "2e9064fad92456deeb9082e84483cb669e3110881a1e371c8414a5a15d2205e9",
+      "name": "xoarian",
       "views": {
         "o1WbDJigCFSgSZT1": {
           "type": "portrait",
@@ -4385,6 +4483,7 @@
     },
     "7bfc9c10c7fa3303941a11afe199a242085905788674869bf6fc48dfcede2b7f": {
       "full_hash": "7bfc9c10c7fa3303941a11afe199a242085905788674869bf6fc48dfcede2b7f",
+      "name": "jah_tohl",
       "views": {
         "TQ5u3QVDppvey8F5": {
           "type": "portrait",
@@ -4420,6 +4519,7 @@
     },
     "67261304a0597af193a52b1ab7b0ec8f8e01acae3d833e85755878550cad7837": {
       "full_hash": "67261304a0597af193a52b1ab7b0ec8f8e01acae3d833e85755878550cad7837",
+      "name": "gosreg",
       "views": {
         "j98Nm4HD6Eiedb4z": {
           "type": "portrait",
@@ -4456,6 +4556,7 @@
     },
     "3992a2ffab7deb4aa280dbb87fb2c1851728c5b0c80762e659f90a34a069b4d5": {
       "full_hash": "3992a2ffab7deb4aa280dbb87fb2c1851728c5b0c80762e659f90a34a069b4d5",
+      "name": "adult_adamantine_dragon",
       "views": {
         "O0PLaHFPx2YLOjqh": {
           "type": "portrait",
@@ -4495,6 +4596,7 @@
     },
     "e8ed5d77d2cfe9fba7b73fa9188b2f69c5427196a352529d4e3208b0d09f7173": {
       "full_hash": "e8ed5d77d2cfe9fba7b73fa9188b2f69c5427196a352529d4e3208b0d09f7173",
+      "name": "adult_conspirator_dragon",
       "views": {
         "OUvjKaMP4opB8x6U": {
           "type": "portrait",
@@ -4534,6 +4636,7 @@
     },
     "1671a99a18d54e0b1c4356268131ad717ca987a50b2e8402984832c898ac0722": {
       "full_hash": "1671a99a18d54e0b1c4356268131ad717ca987a50b2e8402984832c898ac0722",
+      "name": "adult_diabolic_dragon",
       "views": {
         "s3MyIIV78xEBXG9G": {
           "type": "portrait",
@@ -4575,6 +4678,7 @@
     },
     "5ee4f57af7dabfcd8613e95054b49b891319255862f79e78868ec5882e59ae21": {
       "full_hash": "5ee4f57af7dabfcd8613e95054b49b891319255862f79e78868ec5882e59ae21",
+      "name": "adult_empyreal_dragon",
       "views": {
         "ObzEnvRQEqzHjGXi": {
           "type": "portrait",
@@ -4616,6 +4720,7 @@
     },
     "3f504d8aa72e5fec3ec9989acb038083a0816cfbb7f5f344cae09c2a74d25ec6": {
       "full_hash": "3f504d8aa72e5fec3ec9989acb038083a0816cfbb7f5f344cae09c2a74d25ec6",
+      "name": "adult_fortune_dragon",
       "views": {
         "jSVmprvr6m12z24i": {
           "type": "portrait",
@@ -4656,6 +4761,7 @@
     },
     "d6897bc8483be7a1ef8be7bedc0ea29b78cdfdbb25dc537a7b21bff0d9e10f8f": {
       "full_hash": "d6897bc8483be7a1ef8be7bedc0ea29b78cdfdbb25dc537a7b21bff0d9e10f8f",
+      "name": "adult_horned_dragon",
       "views": {
         "9TKtuSMIS95UBTDb": {
           "type": "portrait",
@@ -4698,6 +4804,7 @@
     },
     "94f4bae181b9027c470528f2d143413f8a6ff2e732529bc08ff490ffb6b7f586": {
       "full_hash": "94f4bae181b9027c470528f2d143413f8a6ff2e732529bc08ff490ffb6b7f586",
+      "name": "adult_mirage_dragon",
       "views": {
         "B2c3gq49OnVq502T": {
           "type": "portrait",
@@ -4737,6 +4844,7 @@
     },
     "586a1e48672e9a26bc1cedf49423e0ac9867c2a9b8eed58ab6e5d474b87d4d41": {
       "full_hash": "586a1e48672e9a26bc1cedf49423e0ac9867c2a9b8eed58ab6e5d474b87d4d41",
+      "name": "adult_omen_dragon",
       "views": {
         "sGpjRNdiX12d4UFd": {
           "type": "portrait",
@@ -4776,6 +4884,7 @@
     },
     "5672c714088da265ba05168664565f34678038862682ed622a57bad3bcc4d59e": {
       "full_hash": "5672c714088da265ba05168664565f34678038862682ed622a57bad3bcc4d59e",
+      "name": "dragon_turtle",
       "views": {
         "boBBP34R6ZiI2cHT": {
           "type": "portrait",
@@ -4814,6 +4923,7 @@
     },
     "e928acdadccd6a091980d242f13904fded5e51a4d2a01b192f25c2bea274d04f": {
       "full_hash": "e928acdadccd6a091980d242f13904fded5e51a4d2a01b192f25c2bea274d04f",
+      "name": "fey_dragonet",
       "views": {
         "fWzIqiCMcf4GBxW0": {
           "type": "portrait",
@@ -4851,6 +4961,7 @@
     },
     "81e78d55daf597f5980043ec2fc6c40ac4c63bf9cb2c0d6cdc1031327e9e7b47": {
       "full_hash": "81e78d55daf597f5980043ec2fc6c40ac4c63bf9cb2c0d6cdc1031327e9e7b47",
+      "name": "river_drake",
       "views": {
         "scM9j1TDpr2hfmU8": {
           "type": "portrait",
@@ -4889,6 +5000,7 @@
     },
     "1a351fa0271ea1c6d638316093cfef6ff32256b134dc055d8050ce4a7c4bae58": {
       "full_hash": "1a351fa0271ea1c6d638316093cfef6ff32256b134dc055d8050ce4a7c4bae58",
+      "name": "flame_drake",
       "views": {
         "M3JUiWLfBg4x6oNV": {
           "type": "portrait",
@@ -4926,6 +5038,7 @@
     },
     "38abab4c6f74c1725bd882900e979d65388a68ffb392612080a2f581bf274390": {
       "full_hash": "38abab4c6f74c1725bd882900e979d65388a68ffb392612080a2f581bf274390",
+      "name": "jungle_drake",
       "views": {
         "JlPL4Fn7y5eFxns5": {
           "type": "portrait",
@@ -4962,6 +5075,7 @@
     },
     "bbf540526f7b3cba43d387a5c8299d7625ae88ab386e673685595d8bde721188": {
       "full_hash": "bbf540526f7b3cba43d387a5c8299d7625ae88ab386e673685595d8bde721188",
+      "name": "wyvern",
       "views": {
         "gXNn1Slqhpyh8xBJ": {
           "type": "portrait",
@@ -4998,6 +5112,7 @@
     },
     "33b4768f821b8d324e5b79e1f68565ccabd777a48e7000bee7acac98098520fb": {
       "full_hash": "33b4768f821b8d324e5b79e1f68565ccabd777a48e7000bee7acac98098520fb",
+      "name": "frost_drake",
       "views": {
         "QBXrt3J7XdY2WhFW": {
           "type": "portrait",
@@ -5035,6 +5150,7 @@
     },
     "bfafea76c170c109c060cf9fc971437c2699e2af0770bce07c2d5891b84a313d": {
       "full_hash": "bfafea76c170c109c060cf9fc971437c2699e2af0770bce07c2d5891b84a313d",
+      "name": "desert_drake",
       "views": {
         "o9FFL9xmwHBLfwq7": {
           "type": "portrait",
@@ -5072,6 +5188,7 @@
     },
     "4100334b4aadb1f6877409e48a8acda639ca02e5747e70668839716526648245": {
       "full_hash": "4100334b4aadb1f6877409e48a8acda639ca02e5747e70668839716526648245",
+      "name": "dullahan",
       "views": {
         "B1CbnBcsoclpb155": {
           "type": "portrait",
@@ -5110,6 +5227,7 @@
     },
     "1dfe087122bfe1c383f4645f874f4646533541ebe549bf65c6fa9e84f152acda": {
       "full_hash": "1dfe087122bfe1c383f4645f874f4646533541ebe549bf65c6fa9e84f152acda",
+      "name": "dwarf_warrior",
       "views": {
         "O2FKgmFGk7UmIAox": {
           "type": "portrait",
@@ -5146,6 +5264,7 @@
     },
     "14c66ac8af17f7c57262fb3be7b7729a771ed213623bf0a6c2376827659668d6": {
       "full_hash": "14c66ac8af17f7c57262fb3be7b7729a771ed213623bf0a6c2376827659668d6",
+      "name": "dybbuk",
       "views": {
         "THSxQY6fWFEnUsYh": {
           "type": "portrait",
@@ -5184,6 +5303,7 @@
     },
     "9f56c3254686d268ccadb796b94fe2c3ba3d74714d43cc12cbd4cbc934572b3b": {
       "full_hash": "9f56c3254686d268ccadb796b94fe2c3ba3d74714d43cc12cbd4cbc934572b3b",
+      "name": "giant_eagle",
       "views": {
         "KH1oRxuZHyBEAKtI": {
           "type": "portrait",
@@ -5221,6 +5341,7 @@
     },
     "57faa95ddfb99dbe338147a0582bd863384abd5fbbe72bd19ed84e007092f1aa": {
       "full_hash": "57faa95ddfb99dbe338147a0582bd863384abd5fbbe72bd19ed84e007092f1aa",
+      "name": "electric_eel",
       "views": {
         "C5JEfk9Xq59Whq33": {
           "type": "portrait",
@@ -5258,6 +5379,7 @@
     },
     "18b2fb4503bcc809bc977fcb8d2bb81681fe9c1bae4bdeb08734e46fdbcaab77": {
       "full_hash": "18b2fb4503bcc809bc977fcb8d2bb81681fe9c1bae4bdeb08734e46fdbcaab77",
+      "name": "elananx",
       "views": {
         "Xe0Co6OsT9CKdNQ0": {
           "type": "portrait",
@@ -5294,6 +5416,7 @@
     },
     "bda3d661989bafd11b9f001f5a33ac3309c446109117caac4234e7e48b5e250d": {
       "full_hash": "bda3d661989bafd11b9f001f5a33ac3309c446109117caac4234e7e48b5e250d",
+      "name": "zephyr_hawk",
       "views": {
         "2Z5IUzH7LKuukyCm": {
           "type": "portrait",
@@ -5330,6 +5453,7 @@
     },
     "46f97083aebe1d6fff125ec1761d02ac990cc01375626a5c38dd5a2c90043d5e": {
       "full_hash": "46f97083aebe1d6fff125ec1761d02ac990cc01375626a5c38dd5a2c90043d5e",
+      "name": "elemental_hurricane",
       "views": {
         "tBNxjdX2B9zrPy32": {
           "type": "portrait",
@@ -5367,6 +5491,7 @@
     },
     "f5fe483b501e23850c67958636768a640ecadd41faeef4c7d767ec0165d7837e": {
       "full_hash": "f5fe483b501e23850c67958636768a640ecadd41faeef4c7d767ec0165d7837e",
+      "name": "sod_hound",
       "views": {
         "kwwIXC3Xz728NKML": {
           "type": "portrait",
@@ -5404,6 +5529,7 @@
     },
     "3427aa17004eb1badba35520dde873c444a0fe8c63ce009a1317ec5f19bcd55e": {
       "full_hash": "3427aa17004eb1badba35520dde873c444a0fe8c63ce009a1317ec5f19bcd55e",
+      "name": "living_landslide",
       "views": {
         "iRO0bmAFHz82ilR3": {
           "type": "portrait",
@@ -5441,6 +5567,7 @@
     },
     "fc3f441ef95af9d75eb4c689a8dfb87fc3ef1f531b0b4ccde407cb9bc061a100": {
       "full_hash": "fc3f441ef95af9d75eb4c689a8dfb87fc3ef1f531b0b4ccde407cb9bc061a100",
+      "name": "living_wildfire",
       "views": {
         "QbRNxILo4Bt4PhgQ": {
           "type": "portrait",
@@ -5478,6 +5605,7 @@
     },
     "15c54d141df2979367b9d6e67315f1eef467ac6406568adb095eeb08737f8021": {
       "full_hash": "15c54d141df2979367b9d6e67315f1eef467ac6406568adb095eeb08737f8021",
+      "name": "firewyrm",
       "views": {
         "BIcihy0q9fo6jq8d": {
           "type": "portrait",
@@ -5515,6 +5643,7 @@
     },
     "ab600a0ba87a9688e9f806563165cc40450f835974fd59429ccbd88ebbd35d7d": {
       "full_hash": "ab600a0ba87a9688e9f806563165cc40450f835974fd59429ccbd88ebbd35d7d",
+      "name": "air_scamp",
       "views": {
         "WTabxp6KPxC5FBnY": {
           "type": "portrait",
@@ -5551,6 +5680,7 @@
     },
     "31a8b638e569db92e194d8583fc3d2d9bf02397e3a26d9ea3792ad153af2e0d6": {
       "full_hash": "31a8b638e569db92e194d8583fc3d2d9bf02397e3a26d9ea3792ad153af2e0d6",
+      "name": "fire_scamp",
       "views": {
         "4hTjocO4Q9BKGTDW": {
           "type": "portrait",
@@ -5588,6 +5718,7 @@
     },
     "aedc8c1e72925d4ce0fcdf7fe1514d5509d25085a288c29159b9cf38b7abcd98": {
       "full_hash": "aedc8c1e72925d4ce0fcdf7fe1514d5509d25085a288c29159b9cf38b7abcd98",
+      "name": "brine_shark",
       "views": {
         "HfdD7eXGVBondvf3": {
           "type": "portrait",
@@ -5627,6 +5758,7 @@
     },
     "791e5a9a2e579457d87f7660faf5e51614dbcc3ae0f33fdc99c28e5177e60330": {
       "full_hash": "791e5a9a2e579457d87f7660faf5e51614dbcc3ae0f33fdc99c28e5177e60330",
+      "name": "living_waterfall",
       "views": {
         "lti40AQ1a0JLxsav": {
           "type": "portrait",
@@ -5665,6 +5797,7 @@
     },
     "66a7042b752e0342178c4671dfa7f5867e53bdb0f5078345de4483acd69a096f": {
       "full_hash": "66a7042b752e0342178c4671dfa7f5867e53bdb0f5078345de4483acd69a096f",
+      "name": "elephant",
       "views": {
         "mOYIPWOxZMrJcGho": {
           "type": "subject",
@@ -5701,6 +5834,7 @@
     },
     "f264fbe23184ebf9d066f02128c523f89c655a973160a93003e73545aaafe3ea": {
       "full_hash": "f264fbe23184ebf9d066f02128c523f89c655a973160a93003e73545aaafe3ea",
+      "name": "",
       "views": {
         "dxBEoSzuT562rlx8": {
           "type": "subject",
@@ -5738,6 +5872,7 @@
     },
     "76613edeb714ba82d1568dc54e2233e2d55e4256cbd07bdf5837694a256becf3": {
       "full_hash": "76613edeb714ba82d1568dc54e2233e2d55e4256cbd07bdf5837694a256becf3",
+      "name": "grothlut",
       "views": {
         "blo1ZzgozmkogRJM": {
           "type": "subject",
@@ -5775,6 +5910,7 @@
     },
     "cd3c6683fe8aebc1f93753bd4df3d17430999ad3c4ffed257331407f2ce1ada0": {
       "full_hash": "cd3c6683fe8aebc1f93753bd4df3d17430999ad3c4ffed257331407f2ce1ada0",
+      "name": "irnakurse",
       "views": {
         "481brZTObLqflr1Y": {
           "type": "subject",
@@ -5812,6 +5948,7 @@
     },
     "93f45acc20d57198047312f9e6f99c6a86f3cac48ffdcfbebad790d0a39f4d39": {
       "full_hash": "93f45acc20d57198047312f9e6f99c6a86f3cac48ffdcfbebad790d0a39f4d39",
+      "name": "giant_flytrap",
       "views": {
         "Z3eVaMdbC6o9ORTl": {
           "type": "subject",
@@ -5843,6 +5980,7 @@
     },
     "37f5c53830d49c1fdcd886e4e11702e9ca1fc5bd32fde95676095d4ce705ae6c": {
       "full_hash": "37f5c53830d49c1fdcd886e4e11702e9ca1fc5bd32fde95676095d4ce705ae6c",
+      "name": "gargoyle",
       "views": {
         "o5fviwDH4aX1cNxO": {
           "type": "portrait",
@@ -5880,6 +6018,7 @@
     },
     "305b2887a778ecf0b042962c8461dcb5afbcf1ebb55a340fe007e6b59726ce53": {
       "full_hash": "305b2887a778ecf0b042962c8461dcb5afbcf1ebb55a340fe007e6b59726ce53",
+      "name": "jaathoom",
       "views": {
         "z5kMM4f60wFGty8s": {
           "type": "portrait",
@@ -5918,6 +6057,7 @@
     },
     "9f354b13c964b724fb832d0311c5c8ccb5932c1cc61dbfa9f761d9d1a405ec21": {
       "full_hash": "9f354b13c964b724fb832d0311c5c8ccb5932c1cc61dbfa9f761d9d1a405ec21",
+      "name": "jabali",
       "views": {
         "yQ3D5EXtB19ahtiO": {
           "type": "portrait",
@@ -5957,6 +6097,7 @@
     },
     "8f2eb6ab456cceb13a3db5fe97a6cde2a75ab6f7fbac2a5364592a5502c35fe1": {
       "full_hash": "8f2eb6ab456cceb13a3db5fe97a6cde2a75ab6f7fbac2a5364592a5502c35fe1",
+      "name": "faydhaan",
       "views": {
         "yTIFG8SgJuX3dXMi": {
           "type": "portrait",
@@ -5996,6 +6137,7 @@
     },
     "119aa4407708935e9d987688222c65b16e0190536599d9d77596fc6f9e94be67": {
       "full_hash": "119aa4407708935e9d987688222c65b16e0190536599d9d77596fc6f9e94be67",
+      "name": "ifrit",
       "views": {
         "LLTkNMfqjCns66fO": {
           "type": "portrait",
@@ -6034,6 +6176,7 @@
     },
     "6c59acfea85ed705741f2cd011cf3d4b43b65b677e9f45ca3d1ca5e30011b779": {
       "full_hash": "6c59acfea85ed705741f2cd011cf3d4b43b65b677e9f45ca3d1ca5e30011b779",
+      "name": "ghost_commoner",
       "views": {
         "CDnqDOw0zOMs5fJV": {
           "type": "portrait",
@@ -6073,6 +6216,7 @@
     },
     "625a4f39679f5149eb9e026d4a1605081916000f73a74cad33949701238e0c66": {
       "full_hash": "625a4f39679f5149eb9e026d4a1605081916000f73a74cad33949701238e0c66",
+      "name": "ghost_mage",
       "views": {
         "RaZLgeVjJcT1YOsh": {
           "type": "portrait",
@@ -6113,6 +6257,7 @@
     },
     "aad70f48715272e5d75c555dc1d89c5ce5d41fc8af07e3d40d1bcc3f1ceeb3c4": {
       "full_hash": "aad70f48715272e5d75c555dc1d89c5ce5d41fc8af07e3d40d1bcc3f1ceeb3c4",
+      "name": "ghoul_stalker",
       "views": {
         "DfLW1aLNCPnVA1M5": {
           "type": "portrait",
@@ -6151,6 +6296,7 @@
     },
     "9f371561953bb0c9eca10079493d305a30802be9ab93cd8311cb573e7f761904": {
       "full_hash": "9f371561953bb0c9eca10079493d305a30802be9ab93cd8311cb573e7f761904",
+      "name": "ghoul_soldier",
       "views": {
         "dmhDJgs200sqbFUp": {
           "type": "portrait",
@@ -6189,6 +6335,7 @@
     },
     "d52144271082c4db6d18d391aa215de66dde4851472c4a9664bdb7e7edaf0880": {
       "full_hash": "d52144271082c4db6d18d391aa215de66dde4851472c4a9664bdb7e7edaf0880",
+      "name": "stone_giant",
       "views": {
         "NgYUykAKJKDiqoFr": {
           "type": "portrait",
@@ -6228,6 +6375,7 @@
     },
     "142ea7d761fbaecefc5b38fffca7e435ca3d4518987d1818fdb20bc1cec8c154": {
       "full_hash": "142ea7d761fbaecefc5b38fffca7e435ca3d4518987d1818fdb20bc1cec8c154",
+      "name": "frost_giant",
       "views": {
         "rHDmk1EMe7DJy8gI": {
           "type": "portrait",
@@ -6266,6 +6414,7 @@
     },
     "9ac95deacba14d9cbc47bc3fb307a0af779b439c2ecf8af6e2b52ef372c6be70": {
       "full_hash": "9ac95deacba14d9cbc47bc3fb307a0af779b439c2ecf8af6e2b52ef372c6be70",
+      "name": "fire_giant",
       "views": {
         "x8lhnuHvd5rLtej2": {
           "type": "portrait",
@@ -6319,6 +6468,7 @@
     },
     "f69d5911f9c3cb9bc4bc5117afa62132693d58ce7bd9abac5b503056d5eb7fe3": {
       "full_hash": "f69d5911f9c3cb9bc4bc5117afa62132693d58ce7bd9abac5b503056d5eb7fe3",
+      "name": "cloud_giant",
       "views": {
         "LJiSuxVH6vaiQUOH": {
           "type": "portrait",
@@ -6357,6 +6507,7 @@
     },
     "a88ddd376b9f8e0471cba268218b29657eb6ae74e47047cdaa6f629eb844e6b7": {
       "full_hash": "a88ddd376b9f8e0471cba268218b29657eb6ae74e47047cdaa6f629eb844e6b7",
+      "name": "shadow_giant",
       "views": {
         "nCummzmfShxQ85hj": {
           "type": "portrait",
@@ -6395,6 +6546,7 @@
     },
     "6e6f5d34ec5b14678f221a2e1caaceee681f9ded34db90ad3a998f95c4ff8234": {
       "full_hash": "6e6f5d34ec5b14678f221a2e1caaceee681f9ded34db90ad3a998f95c4ff8234",
+      "name": "rune_giant",
       "views": {
         "vyfbKkw4XxOk38Yr": {
           "type": "portrait",
@@ -6432,6 +6584,7 @@
     },
     "a97937bf09fbad5e06951752335bf7122e803c397b0025c58228adec50b506ba": {
       "full_hash": "a97937bf09fbad5e06951752335bf7122e803c397b0025c58228adec50b506ba",
+      "name": "gimmerling",
       "views": {
         "eknQ9DCjBygYE6bq": {
           "type": "portrait",
@@ -6468,6 +6621,7 @@
     },
     "6ec83a64a3cbd9c47ce73d6eae8f5a33698de22d4ef2686be42c70747de2aa22": {
       "full_hash": "6ec83a64a3cbd9c47ce73d6eae8f5a33698de22d4ef2686be42c70747de2aa22",
+      "name": "globster",
       "views": {
         "TIzyalIIcPt83Tie": {
           "type": "portrait",
@@ -6505,6 +6659,7 @@
     },
     "f637e7080055e1e2c8fa1836992321b5d76ede44b947b3e76ae47abc5f785efb": {
       "full_hash": "f637e7080055e1e2c8fa1836992321b5d76ede44b947b3e76ae47abc5f785efb",
+      "name": "gnome_bard",
       "views": {
         "QscbNWjZFX5cW5u4": {
           "type": "portrait",
@@ -6541,6 +6696,7 @@
     },
     "43a596e4cd727852a768e60119ffb7c598ed7404aed7dbd7f0977236c9db7d1f": {
       "full_hash": "43a596e4cd727852a768e60119ffb7c598ed7404aed7dbd7f0977236c9db7d1f",
+      "name": "umbral_gnome_scout",
       "views": {
         "nRUmL0ulnypeMhwe": {
           "type": "portrait",
@@ -6578,6 +6734,7 @@
     },
     "8062d3971845a12c41b33ff1bdd19fae27d15786fbd5a0759ff634ea20ecb4c6": {
       "full_hash": "8062d3971845a12c41b33ff1bdd19fae27d15786fbd5a0759ff634ea20ecb4c6",
+      "name": "goblin_warrior",
       "views": {
         "hbAwt2nJlCh8IWDa": {
           "type": "portrait",
@@ -6617,6 +6774,7 @@
     },
     "81e6ab270210c31a72c365f8388c53b6655ac2974962d0fbf82e0e344d86ca8e": {
       "full_hash": "81e6ab270210c31a72c365f8388c53b6655ac2974962d0fbf82e0e344d86ca8e",
+      "name": "goblin_pyro",
       "views": {
         "ikKYHfnm1icqRRbX": {
           "type": "portrait",
@@ -6654,6 +6812,7 @@
     },
     "2e9a4285e8390affd66902e3f190ba20373b884ad941196caae538a02833e273": {
       "full_hash": "2e9a4285e8390affd66902e3f190ba20373b884ad941196caae538a02833e273",
+      "name": "Goblin Dog",
       "views": {
         "7iK10Aaze6wXAHsW": {
           "type": "portrait",
@@ -6690,6 +6849,7 @@
     },
     "12246e7806d0bffafd93fc935b4d5745764c81f4f29cbdacee947f858d0b01e9": {
       "full_hash": "12246e7806d0bffafd93fc935b4d5745764c81f4f29cbdacee947f858d0b01e9",
+      "name": "gogiteth",
       "views": {
         "dUX0J90LxkX8eaDs": {
           "type": "portrait",
@@ -6736,6 +6896,7 @@
     },
     "03ec06389fd5706fcbf8026bcc7dfaf1da88a433a76da7849421edb68e5d39ce": {
       "full_hash": "03ec06389fd5706fcbf8026bcc7dfaf1da88a433a76da7849421edb68e5d39ce",
+      "name": "graveknight",
       "views": {
         "brO8P8omKdd0phf5": {
           "type": "portrait",
@@ -6777,6 +6938,7 @@
     },
     "dc85aa8e960bb0ea3458cd111f0202b44d23cb5622ddeae4196b04d71a15adb2": {
       "full_hash": "dc85aa8e960bb0ea3458cd111f0202b44d23cb5622ddeae4196b04d71a15adb2",
+      "name": "mitflit",
       "views": {
         "WuY0ZvRinxizN1sm": {
           "type": "portrait",
@@ -6821,6 +6983,7 @@
     },
     "699f2d8b8a0797bf39c251b2ba0bd9c5d7b7658b2480f67c43e97043b0bdf756": {
       "full_hash": "699f2d8b8a0797bf39c251b2ba0bd9c5d7b7658b2480f67c43e97043b0bdf756",
+      "name": "jinkin",
       "views": {
         "h5FfhzqYSiTpbR5i": {
           "type": "portrait",
@@ -6862,6 +7025,7 @@
     },
     "f2da1f3fbaad614628c1487fa5760a609405de9b4b693caf01f55461e5ce5af2": {
       "full_hash": "f2da1f3fbaad614628c1487fa5760a609405de9b4b693caf01f55461e5ce5af2",
+      "name": "griffon",
       "views": {
         "MFYHPnHpSZ4JjIwt": {
           "type": "portrait",
@@ -6898,6 +7062,7 @@
     },
     "6b77e13a79c6d17c6495a8ce6fd8c6a87f42ca67aed339227c9567fd6f0910ae": {
       "full_hash": "6b77e13a79c6d17c6495a8ce6fd8c6a87f42ca67aed339227c9567fd6f0910ae",
+      "name": "grikkitog",
       "views": {
         "ee4RGClWBgsoKmlO": {
           "type": "portrait",
@@ -6935,6 +7100,7 @@
     },
     "3b89d73ac93910585633080de86f32c11583e633a2db3c08cb2862dcfdd30fbc": {
       "full_hash": "3b89d73ac93910585633080de86f32c11583e633a2db3c08cb2862dcfdd30fbc",
+      "name": "grim_reaper",
       "views": {
         "zxOeEjvAtdND3NJN": {
           "type": "portrait",
@@ -6972,6 +7138,7 @@
     },
     "8ba241c54e0c0c3524c31edbb4baaacb14a0d7896cf1c02edf479ac7c78b0ab9": {
       "full_hash": "8ba241c54e0c0c3524c31edbb4baaacb14a0d7896cf1c02edf479ac7c78b0ab9",
+      "name": "lesser_death",
       "views": {
         "0oEUxE73fLxjqAJC": {
           "type": "portrait",
@@ -7009,6 +7176,7 @@
     },
     "fa0687372972c1526cc181c7d6ec29fee6dfd5f9c9a34b8dc1559f7dd5fcb82e": {
       "full_hash": "fa0687372972c1526cc181c7d6ec29fee6dfd5f9c9a34b8dc1559f7dd5fcb82e",
+      "name": "grindylow",
       "views": {
         "KoEmiNaZZilyff6h": {
           "type": "portrait",
@@ -7046,6 +7214,7 @@
     },
     "349f73239e9974fdc59e6e25921e2132e2393463904f8fe854559ea2e02a50dc": {
       "full_hash": "349f73239e9974fdc59e6e25921e2132e2393463904f8fe854559ea2e02a50dc",
+      "name": "guthallath",
       "views": {
         "YMgyyo0qkvh1cj4S": {
           "type": "portrait",
@@ -7082,6 +7251,7 @@
     },
     "f25294c6f0bf0aa14701dbd3333c334f2e040197a0dd7b748043d111861a6a4a": {
       "full_hash": "f25294c6f0bf0aa14701dbd3333c334f2e040197a0dd7b748043d111861a6a4a",
+      "name": "sea_hag",
       "views": {
         "3O6BiV4WLWyfMELw": {
           "type": "portrait",
@@ -7119,6 +7289,7 @@
     },
     "3fc794ea39d76b7a15f1b2f2da27d12625a7fd2b58446fa374b5f175e3296e80": {
       "full_hash": "3fc794ea39d76b7a15f1b2f2da27d12625a7fd2b58446fa374b5f175e3296e80",
+      "name": "sweet_hag",
       "views": {
         "VevyHrKCJAGcdvKU": {
           "type": "portrait",
@@ -7156,6 +7327,7 @@
     },
     "757afcb5083393482edc65aabfcd437ded2085397c26f4872037f894ee3dee1e": {
       "full_hash": "757afcb5083393482edc65aabfcd437ded2085397c26f4872037f894ee3dee1e",
+      "name": "iron_hag",
       "views": {
         "C6KqyNeuUMXLTt9G": {
           "type": "portrait",
@@ -7193,6 +7365,7 @@
     },
     "6dd20ea4ba0da00f14edfeeb6ce7cb8b50129d530e88d7b05845078fad55feb2": {
       "full_hash": "6dd20ea4ba0da00f14edfeeb6ce7cb8b50129d530e88d7b05845078fad55feb2",
+      "name": "cuckoo_hag",
       "views": {
         "KaGtGz11cMVUi8ge": {
           "type": "portrait",
@@ -7230,6 +7403,7 @@
     },
     "77e643bd69ce9f8766066c3ed0a041994e2973bc05ebf1e22d512abcf1accbe6": {
       "full_hash": "77e643bd69ce9f8766066c3ed0a041994e2973bc05ebf1e22d512abcf1accbe6",
+      "name": "halfling_street_watcher",
       "views": {
         "auTIH6hEkhf85yWR": {
           "type": "portrait",
@@ -7267,6 +7441,7 @@
     },
     "344d61db4d90bd0860995c593e3679af51dab6263640635d5532e590b37589ec": {
       "full_hash": "344d61db4d90bd0860995c593e3679af51dab6263640635d5532e590b37589ec",
+      "name": "harpy",
       "views": {
         "yfYAzqhbAjUJjURF": {
           "type": "portrait",
@@ -7322,6 +7497,7 @@
     },
     "0e45aff0194c9881968bd193c59cb234edce3c608518321a75402b913a09430d": {
       "full_hash": "0e45aff0194c9881968bd193c59cb234edce3c608518321a75402b913a09430d",
+      "name": "hell_hound",
       "views": {
         "bJKe3DgrvayAfa4S": {
           "type": "portrait",
@@ -7365,6 +7541,7 @@
     },
     "5928ee8193e6e1d8b4efe36cbacacea5f07690d4379ee89a407c4f61c1355ede": {
       "full_hash": "5928ee8193e6e1d8b4efe36cbacacea5f07690d4379ee89a407c4f61c1355ede",
+      "name": "herexen",
       "views": {
         "PfX0iv0dB61Xollj": {
           "type": "portrait",
@@ -7403,6 +7580,7 @@
     },
     "e960a52c8cf290fb9583532911f04faa5638f24600b2bf483056a74a82aba6f8": {
       "full_hash": "e960a52c8cf290fb9583532911f04faa5638f24600b2bf483056a74a82aba6f8",
+      "name": "hippocampus",
       "views": {
         "P6j3ot4vQFxDtXEk": {
           "type": "portrait",
@@ -7442,6 +7620,7 @@
     },
     "aeff31a2907362198e3eceb62aff4ab564e7b35ce7f7ac6f2fd6ae7ffda59fa4": {
       "full_hash": "aeff31a2907362198e3eceb62aff4ab564e7b35ce7f7ac6f2fd6ae7ffda59fa4",
+      "name": "hippogriff",
       "views": {
         "ASwCXcYUiYne2nyO": {
           "type": "portrait",
@@ -7480,6 +7659,7 @@
     },
     "46fde78789a323a2d286153423490a6b68102c59edf87a15d72d6bb5fd71be5b": {
       "full_hash": "46fde78789a323a2d286153423490a6b68102c59edf87a15d72d6bb5fd71be5b",
+      "name": "hobgoblin_soldier",
       "views": {
         "HIjY5EIpbeNHbZlE": {
           "type": "portrait",
@@ -7517,6 +7697,7 @@
     },
     "5e0a513c44cdb2cd0178202a0c41d8493a920d21fa999540d3df71dc18d4dc81": {
       "full_hash": "5e0a513c44cdb2cd0178202a0c41d8493a920d21fa999540d3df71dc18d4dc81",
+      "name": "hobgoblin_archer",
       "views": {
         "JRvhNHYzGjvLL2hJ": {
           "type": "portrait",
@@ -7554,6 +7735,7 @@
     },
     "b9dfcf8be49572acd86be63d74dd546888ecb930c634c661a600bc6b2460429e": {
       "full_hash": "b9dfcf8be49572acd86be63d74dd546888ecb930c634c661a600bc6b2460429e",
+      "name": "homunculus",
       "views": {
         "xeXwmFUtDdIuiUDS": {
           "type": "portrait",
@@ -7594,6 +7776,7 @@
     },
     "25e8e7e8a2d8008bef014a7c032a99c8b98f6e888e6bc685cec4be3da1f7f6e4": {
       "full_hash": "25e8e7e8a2d8008bef014a7c032a99c8b98f6e888e6bc685cec4be3da1f7f6e4",
+      "name": "war_horse",
       "views": {
         "kinoJV5NF3aRsLcE": {
           "type": "portrait",
@@ -7630,6 +7813,7 @@
     },
     "4f3098fc9291051b6fb361c04351bf18da8241e37a0ce20e1d26a973d98efd6b": {
       "full_hash": "4f3098fc9291051b6fb361c04351bf18da8241e37a0ce20e1d26a973d98efd6b",
+      "name": "hryngar_bombardier",
       "views": {
         "qry00kl8cfzgT4qx": {
           "type": "portrait",
@@ -7666,6 +7850,7 @@
     },
     "49dc6bb2d9558be9aa8c69887e75d170d0b316a8ab4b48329b2f44cd0069b0f6": {
       "full_hash": "49dc6bb2d9558be9aa8c69887e75d170d0b316a8ab4b48329b2f44cd0069b0f6",
+      "name": "hryngar_taskmaster",
       "views": {
         "nUaaqOX1CyX9Eje7": {
           "type": "portrait",
@@ -7704,6 +7889,7 @@
     },
     "5795c812021399cd378c13ab41032b4a74b27aa456d8da3545b464b7a5ac49cf": {
       "full_hash": "5795c812021399cd378c13ab41032b4a74b27aa456d8da3545b464b7a5ac49cf",
+      "name": "hydra",
       "views": {
         "42WfZXO6ta5aivbi": {
           "type": "portrait",
@@ -7741,6 +7927,7 @@
     },
     "5ec68c9ce230222736007858c0b6fa5d17b88ef852c9af9eab602cee64bf85e9": {
       "full_hash": "5ec68c9ce230222736007858c0b6fa5d17b88ef852c9af9eab602cee64bf85e9",
+      "name": "hyena",
       "views": {
         "e0ylUXvUK3i1scNp": {
           "type": "portrait",
@@ -7777,6 +7964,7 @@
     },
     "bb3f026cbc977348f347d066ee784f1634d4154126b4769422c51ac71f5c6ec5": {
       "full_hash": "bb3f026cbc977348f347d066ee784f1634d4154126b4769422c51ac71f5c6ec5",
+      "name": "imp",
       "views": {
         "8RRSsRwKjZobpohG": {
           "type": "portrait",
@@ -7815,6 +8003,7 @@
     },
     "e037a69696ce8c4be858cc08d371b783cd0db97f72194f60ecf63c62f39ce897": {
       "full_hash": "e037a69696ce8c4be858cc08d371b783cd0db97f72194f60ecf63c62f39ce897",
+      "name": "iron_warden",
       "views": {
         "KZpbG2qjVANmyqVL": {
           "type": "portrait",
@@ -7852,6 +8041,7 @@
     },
     "ea6d14eb2177009052ed16efba199caf5cd895881a4defeab68371d437d35e17": {
       "full_hash": "ea6d14eb2177009052ed16efba199caf5cd895881a4defeab68371d437d35e17",
+      "name": "kholo_bonekeeper",
       "views": {
         "j1H3PBjnoyQd5DE8": {
           "type": "portrait",
@@ -7889,6 +8079,7 @@
     },
     "fbf0a7013775a377e0dcea15d99f2a2630042b4324a42863eed2b2723fde16d2": {
       "full_hash": "fbf0a7013775a377e0dcea15d99f2a2630042b4324a42863eed2b2723fde16d2",
+      "name": "kholo_sergeant",
       "views": {
         "TZNM0LQqEeIJT7NV": {
           "type": "portrait",
@@ -7926,6 +8117,7 @@
     },
     "93a477e69d86a1ec16e95ba529d031f95d5a44aa6b52c5aaaa0afe93b0b2273e": {
       "full_hash": "93a477e69d86a1ec16e95ba529d031f95d5a44aa6b52c5aaaa0afe93b0b2273e",
+      "name": "kobold_warrior",
       "views": {
         "puKGGBZODj2Hb4Db": {
           "type": "portrait",
@@ -7965,6 +8157,7 @@
     },
     "8187cd0a1e06a01195b24682b4612b15eba2d4336ca0b0f4678dad1e763332d9": {
       "full_hash": "8187cd0a1e06a01195b24682b4612b15eba2d4336ca0b0f4678dad1e763332d9",
+      "name": "kobold_cavern_mage",
       "views": {
         "KwiRJNj0LAbK8VDt": {
           "type": "portrait",
@@ -8002,6 +8195,7 @@
     },
     "634f625433e1099350e65e79fafb194d281c7ade75d7c26ebcc5e9580b5ce237": {
       "full_hash": "634f625433e1099350e65e79fafb194d281c7ade75d7c26ebcc5e9580b5ce237",
+      "name": "kraken",
       "views": {
         "BLie83Xi1TC9cuKP": {
           "type": "portrait",
@@ -8039,6 +8233,7 @@
     },
     "ea5c1f172235d08a6132046cb647e18670cebcd9866189b65ae37cafc9911fb5": {
       "full_hash": "ea5c1f172235d08a6132046cb647e18670cebcd9866189b65ae37cafc9911fb5",
+      "name": "krooth",
       "views": {
         "ZtSx7Qys1KbFerDx": {
           "type": "portrait",
@@ -8076,6 +8271,7 @@
     },
     "2a420221e9b6b50e637c7f4448de3c7da7b819dfa5d89685fdd0fdc3ed7938f5": {
       "full_hash": "2a420221e9b6b50e637c7f4448de3c7da7b819dfa5d89685fdd0fdc3ed7938f5",
+      "name": "lamia",
       "views": {
         "CN1KWkDXCMaCtaRz": {
           "type": "portrait",
@@ -8113,6 +8309,7 @@
     },
     "846e4a8599abcd850da097b6f1a4a7d1b6fe1da5e8203a80033ddc384e88fad7": {
       "full_hash": "846e4a8599abcd850da097b6f1a4a7d1b6fe1da5e8203a80033ddc384e88fad7",
+      "name": "lamia_matriarch",
       "views": {
         "fSi1ArlQD40cS5wI": {
           "type": "portrait",
@@ -8150,6 +8347,7 @@
     },
     "1b822feac5248dfec97c74462125ff0e018db3f7639fb0a554e97a4c98ce329e": {
       "full_hash": "1b822feac5248dfec97c74462125ff0e018db3f7639fb0a554e97a4c98ce329e",
+      "name": "fungus_leshy",
       "views": {
         "Tmu6Xdy6V2aMsnnu": {
           "type": "portrait",
@@ -8190,6 +8388,7 @@
     },
     "ce72e4fb7f813586a9d5250a8d8c377db3afaebddff0a2b320542f21c74fb94a": {
       "full_hash": "ce72e4fb7f813586a9d5250a8d8c377db3afaebddff0a2b320542f21c74fb94a",
+      "name": "lich",
       "views": {
         "jS6yBeTWRFbS5SrQ": {
           "type": "portrait",
@@ -8229,6 +8428,7 @@
     },
     "8534c0b6ed03bb3a92e5b4bcb999f21151bc974dacfb53dad4baaea44a577fcf": {
       "full_hash": "8534c0b6ed03bb3a92e5b4bcb999f21151bc974dacfb53dad4baaea44a577fcf",
+      "name": "crag_linnorm",
       "views": {
         "JEKnFAI2aAEeloBj": {
           "type": "portrait",
@@ -8275,6 +8475,7 @@
     },
     "c31a02a74c09c8cbe98ea9fc795bea3cb05f707a0f16a6f268908c7d01eb5ee2": {
       "full_hash": "c31a02a74c09c8cbe98ea9fc795bea3cb05f707a0f16a6f268908c7d01eb5ee2",
+      "name": "ice_linnorm",
       "views": {
         "spDnMwMz3KlcvoeZ": {
           "type": "portrait",
@@ -8312,6 +8513,7 @@
     },
     "b1149b1683b4692a37ca3e590e7e20b09542be625429c1b4df78805880c9894f": {
       "full_hash": "b1149b1683b4692a37ca3e590e7e20b09542be625429c1b4df78805880c9894f",
+      "name": "tarn_linnorm",
       "views": {
         "GS9m238kruKLJQKw": {
           "type": "portrait",
@@ -8349,6 +8551,7 @@
     },
     "a1de84d6792ffdf702d4ff9c810bf1220c9932682e754a5d4a345562060e9e1c": {
       "full_hash": "a1de84d6792ffdf702d4ff9c810bf1220c9932682e754a5d4a345562060e9e1c",
+      "name": "tor_linnorm",
       "views": {
         "Y8P9XPoAbRh62kjQ": {
           "type": "portrait",
@@ -8385,6 +8588,7 @@
     },
     "543f8e436c3dd50bfc682bb45630b5f3ecd158bb35097f222011bcca5484f975": {
       "full_hash": "543f8e436c3dd50bfc682bb45630b5f3ecd158bb35097f222011bcca5484f975",
+      "name": "giant_gecko",
       "views": {
         "JIfR0Lb3lGlDEE8l": {
           "type": "portrait",
@@ -8421,6 +8625,7 @@
     },
     "20048087c6533fc055eecf376e0509836ef1c9833e49668715aac82b89040fbc": {
       "full_hash": "20048087c6533fc055eecf376e0509836ef1c9833e49668715aac82b89040fbc",
+      "name": "giant_monitor_lizard",
       "views": {
         "VqBUZXRvj2Je5GrS": {
           "type": "portrait",
@@ -8457,6 +8662,7 @@
     },
     "f406f5a2232f3ec086a6e2eb16a7fb330035dd3883c80fd60c01c3bf8bb95721": {
       "full_hash": "f406f5a2232f3ec086a6e2eb16a7fb330035dd3883c80fd60c01c3bf8bb95721",
+      "name": "lizardfolk_defender",
       "views": {
         "3d7VTe0NsPZWJQpz": {
           "type": "portrait",
@@ -8494,6 +8700,7 @@
     },
     "99fb7b79af4318442db95d10e828c0ec4a4ccd85646045ca211b283fa5ee6299": {
       "full_hash": "99fb7b79af4318442db95d10e828c0ec4a4ccd85646045ca211b283fa5ee6299",
+      "name": "lizardfolk_scout",
       "views": {
         "08WCRJHNLGEDo0VX": {
           "type": "portrait",
@@ -8531,6 +8738,7 @@
     },
     "c29d97b744ba6e6a87e1f8860dba41364532bb84226a494774063b2273a38722": {
       "full_hash": "c29d97b744ba6e6a87e1f8860dba41364532bb84226a494774063b2273a38722",
+      "name": "manticore",
       "views": {
         "OCPExlBVCd30Ilm4": {
           "type": "portrait",
@@ -8574,6 +8782,7 @@
     },
     "ffca26e2d8dbcbf828204c9bc28414dc65a32cd70685cdaa0c897237ce9cd36f": {
       "full_hash": "ffca26e2d8dbcbf828204c9bc28414dc65a32cd70685cdaa0c897237ce9cd36f",
+      "name": "giant_mantis",
       "views": {
         "ZJDWkqHus6Qn06wq": {
           "type": "portrait",
@@ -8610,6 +8819,7 @@
     },
     "095cc21303c1c17535739b210be0f5e96c6f276c521ff25bc0e1a5aeda13d4b2": {
       "full_hash": "095cc21303c1c17535739b210be0f5e96c6f276c521ff25bc0e1a5aeda13d4b2",
+      "name": "medusa",
       "views": {
         "rK66lbTcLVQt11Bj": {
           "type": "portrait",
@@ -8649,6 +8859,7 @@
     },
     "960e1b62957da63305c3eef4a001af25003d0e76c4d35016f85776e1e2aaaba8": {
       "full_hash": "960e1b62957da63305c3eef4a001af25003d0e76c4d35016f85776e1e2aaaba8",
+      "name": "merfolk_wavecaller",
       "views": {
         "aeqc3Ew0Ub0ZxoC2": {
           "type": "portrait",
@@ -8688,6 +8899,7 @@
     },
     "83cd0f8627faafeb5fdeff41bdaf7403862b843a96846b30ea62a3dc6fc43b8e": {
       "full_hash": "83cd0f8627faafeb5fdeff41bdaf7403862b843a96846b30ea62a3dc6fc43b8e",
+      "name": "minotaur_hunter",
       "views": {
         "bXp2K4kzeDCeCTpJ": {
           "type": "portrait",
@@ -8725,6 +8937,7 @@
     },
     "a79b29d553db216218cc88908f84dfe859cbb669e541960fbe01bc79f1c1613d": {
       "full_hash": "a79b29d553db216218cc88908f84dfe859cbb669e541960fbe01bc79f1c1613d",
+      "name": "mukradi",
       "views": {
         "xBUo31T0cepYgqWV": {
           "type": "portrait",
@@ -8761,6 +8974,7 @@
     },
     "d171d3a10cd45a799582e47954c1f9c28465db63d3396443cf4597ed915f0bf6": {
       "full_hash": "d171d3a10cd45a799582e47954c1f9c28465db63d3396443cf4597ed915f0bf6",
+      "name": "mummy_guardian",
       "views": {
         "YE4EBx2jyPOPnUga": {
           "type": "portrait",
@@ -8800,6 +9014,7 @@
     },
     "987899b1390ffdca2b55aa4482bddff25c9f78346774cbd06e2c67650bdcad32": {
       "full_hash": "987899b1390ffdca2b55aa4482bddff25c9f78346774cbd06e2c67650bdcad32",
+      "name": "mummy_pharaoh",
       "views": {
         "zrwsWvuYfQChjDqV": {
           "type": "portrait",
@@ -8838,6 +9053,7 @@
     },
     "b86c00a47d5835d63aeccd470881b46b37da37eaa39907cad1b2f6b71181eac9": {
       "full_hash": "b86c00a47d5835d63aeccd470881b46b37da37eaa39907cad1b2f6b71181eac9",
+      "name": "smaranava",
       "views": {
         "V4j7wQAg2VvF0DIs": {
           "type": "portrait",
@@ -8874,6 +9090,7 @@
     },
     "3a08d4dc7638b9f8e1da3eefd79c619537fe8f89ba09e699b379247f16294cf5": {
       "full_hash": "3a08d4dc7638b9f8e1da3eefd79c619537fe8f89ba09e699b379247f16294cf5",
+      "name": "vicharamuni",
       "views": {
         "HcXhhVrOxrajqy3q": {
           "type": "portrait",
@@ -8911,6 +9128,7 @@
     },
     "2b6f7458e969be3735ac9ee4f29510464e6f1b143c5afb7c585e6088d393b30b": {
       "full_hash": "2b6f7458e969be3735ac9ee4f29510464e6f1b143c5afb7c585e6088d393b30b",
+      "name": "nightmare",
       "views": {
         "rVWjsPCFZxLQmDE6": {
           "type": "portrait",
@@ -8951,6 +9169,7 @@
     },
     "cf5ed829712b262c58fe7886be078b9f62d5f772d2654e0623fd4be8e79cf840": {
       "full_hash": "cf5ed829712b262c58fe7886be078b9f62d5f772d2654e0623fd4be8e79cf840",
+      "name": "nilith",
       "views": {
         "gEu7CTLXK6G9vasQ": {
           "type": "portrait",
@@ -8988,6 +9207,7 @@
     },
     "8234bce0a6218b34869be88ec782d1a59a2f89975a07f0fd52af760924f97623": {
       "full_hash": "8234bce0a6218b34869be88ec782d1a59a2f89975a07f0fd52af760924f97623",
+      "name": "norn",
       "views": {
         "F1apjkf6Hd6lWyMx": {
           "type": "portrait",
@@ -9026,6 +9246,7 @@
     },
     "d58ade897078714309faf08c8cb9c4b27ad99b3b475f4b4eb21d8a229035d614": {
       "full_hash": "d58ade897078714309faf08c8cb9c4b27ad99b3b475f4b4eb21d8a229035d614",
+      "name": "noxious_needler",
       "views": {
         "r4QxwO6nsKkga9i4": {
           "type": "portrait",
@@ -9064,6 +9285,7 @@
     },
     "8a0232ef516b927940bdf14fef90d03b0ebc1414ef85577d2ea0d0f315b0d4dc": {
       "full_hash": "8a0232ef516b927940bdf14fef90d03b0ebc1414ef85577d2ea0d0f315b0d4dc",
+      "name": "nuckelavee",
       "views": {
         "1UVCwN6yG5tmP0BP": {
           "type": "portrait",
@@ -9101,6 +9323,7 @@
     },
     "d129ec6b361fc3d8df3841775bab7776517615db0e1613867c1d5c14156d3222": {
       "full_hash": "d129ec6b361fc3d8df3841775bab7776517615db0e1613867c1d5c14156d3222",
+      "name": "naiad",
       "views": {
         "el0TYtEoobzWooTp": {
           "type": "portrait",
@@ -9144,6 +9367,7 @@
     },
     "2f0052c28c8a5273ef28b711bbb8d447b04cb49b285784f9eee9fb75ac8a4018": {
       "full_hash": "2f0052c28c8a5273ef28b711bbb8d447b04cb49b285784f9eee9fb75ac8a4018",
+      "name": "dryad",
       "views": {
         "rllHpt96BusXUP5v": {
           "type": "portrait",
@@ -9184,6 +9408,7 @@
     },
     "7901e317e10ddca06c3ad319fe92865a8771c290b57562528bb06108095d8c05": {
       "full_hash": "7901e317e10ddca06c3ad319fe92865a8771c290b57562528bb06108095d8c05",
+      "name": "naiad_queen",
       "views": {
         "eR0kZHbIDk3eL3KV": {
           "type": "portrait",
@@ -9233,6 +9458,7 @@
     },
     "845d827a3c922b471164fc06dfb52a1705437643cb8969de73af31806b95e844": {
       "full_hash": "845d827a3c922b471164fc06dfb52a1705437643cb8969de73af31806b95e844",
+      "name": "dryad_queen",
       "views": {
         "l2eOTabq2Ll9bQ1y": {
           "type": "portrait",
@@ -9272,6 +9498,7 @@
     },
     "76e58e8e0f03d3656e2cf96ae301b554e1f6128a42c764bfd58032df8fff64c5": {
       "full_hash": "76e58e8e0f03d3656e2cf96ae301b554e1f6128a42c764bfd58032df8fff64c5",
+      "name": "giant_octopus",
       "views": {
         "MPhxpoUst2FvTObe": {
           "type": "portrait",
@@ -9309,6 +9536,7 @@
     },
     "f6f1fe0d28fd038ee2f3a6972a4998378ad02f16d5bfee08eb1dc12e129f3698": {
       "full_hash": "f6f1fe0d28fd038ee2f3a6972a4998378ad02f16d5bfee08eb1dc12e129f3698",
+      "name": "larval_ofalth",
       "views": {
         "1VJ5wWu0FxSRwhPC": {
           "type": "portrait",
@@ -9344,6 +9572,7 @@
     },
     "81a3a691afc2ce11d8fae650cd2cf030c0d40698c83ff483cbbb2bbcfa8f3a00": {
       "full_hash": "81a3a691afc2ce11d8fae650cd2cf030c0d40698c83ff483cbbb2bbcfa8f3a00",
+      "name": "ogre_warrior",
       "views": {
         "8vXvc0cYvqrqE8eF": {
           "type": "portrait",
@@ -9381,6 +9610,7 @@
     },
     "94237e91e25122de702f9392613b2f93da9d33ace7146c789c4a14703658e01f": {
       "full_hash": "94237e91e25122de702f9392613b2f93da9d33ace7146c789c4a14703658e01f",
+      "name": "ogre_boss",
       "views": {
         "5aQYsnSjwByJFFI5": {
           "type": "portrait",
@@ -9418,6 +9648,7 @@
     },
     "2a9180c55a790a57f42381f8574445dc298a2d19643e67f616b3f08e435582db": {
       "full_hash": "2a9180c55a790a57f42381f8574445dc298a2d19643e67f616b3f08e435582db",
+      "name": "mountain_oni",
       "views": {
         "1N9akj0jIWakxcH9": {
           "type": "portrait",
@@ -9456,6 +9687,7 @@
     },
     "3f750b9fe2c066bd2a2e03095d1e8a1a1b02b02d098643ed15dcb636b5dc7c24": {
       "full_hash": "3f750b9fe2c066bd2a2e03095d1e8a1a1b02b02d098643ed15dcb636b5dc7c24",
+      "name": "snow_oni",
       "views": {
         "yhOu8vKbIvX0O6g5": {
           "type": "portrait",
@@ -9495,6 +9727,7 @@
     },
     "aa1afc1546785ffdf9176e3d6df50f12eb8e12a946e24a4347595a39943e750c": {
       "full_hash": "aa1afc1546785ffdf9176e3d6df50f12eb8e12a946e24a4347595a39943e750c",
+      "name": "caldera_oni",
       "views": {
         "zqJOFgpFc2OA18cm": {
           "type": "portrait",
@@ -9534,6 +9767,7 @@
     },
     "b09e797308a17fd5206e23877385488e2252d60ce36142fca74ca2e4ceb8575b": {
       "full_hash": "b09e797308a17fd5206e23877385488e2252d60ce36142fca74ca2e4ceb8575b",
+      "name": "island_oni",
       "views": {
         "jeyWzzBzNTduOpzP": {
           "type": "portrait",
@@ -9573,6 +9807,7 @@
     },
     "3e26702423f3c10ed219f18ef9f780f98e335fc4852dc06f9217101c66733109": {
       "full_hash": "3e26702423f3c10ed219f18ef9f780f98e335fc4852dc06f9217101c66733109",
+      "name": "string_slime",
       "views": {
         "0lmM2sdmfDawWf5c": {
           "type": "portrait",
@@ -9610,6 +9845,7 @@
     },
     "822736ce79edd68ee84bc0bb4072f1dd4e2f9b422647f0a323ccbe1034e31fdc": {
       "full_hash": "822736ce79edd68ee84bc0bb4072f1dd4e2f9b422647f0a323ccbe1034e31fdc",
+      "name": "living_tar",
       "views": {
         "VIWNSVGAL4nTzhXZ": {
           "type": "portrait",
@@ -9647,6 +9883,7 @@
     },
     "b3a0ea9e6ed906565486bab133800395694fd2f3868ea0d318fc1c4013796334": {
       "full_hash": "b3a0ea9e6ed906565486bab133800395694fd2f3868ea0d318fc1c4013796334",
+      "name": "orc_scrapper",
       "views": {
         "IRYiXXfOJHm6p9g2": {
           "type": "portrait",
@@ -9686,6 +9923,7 @@
     },
     "de5fc1aaa4460fd18f474215ecf0f491665efc6016da8f099e3011f8886cb660": {
       "full_hash": "de5fc1aaa4460fd18f474215ecf0f491665efc6016da8f099e3011f8886cb660",
+      "name": "dromaar_mountaineer",
       "views": {
         "t5WXQY6mqPRNa0nE": {
           "type": "portrait",
@@ -9725,6 +9963,7 @@
     },
     "cf4910cd32b01ac0ff27e85c7ec859893f48dee80a0a24df54c3ebb5b2003bc5": {
       "full_hash": "cf4910cd32b01ac0ff27e85c7ec859893f48dee80a0a24df54c3ebb5b2003bc5",
+      "name": "paleohemoth",
       "views": {
         "TlfR9ryMMJQGlFMQ": {
           "type": "portrait",
@@ -9762,6 +10001,7 @@
     },
     "15be4fd2fcfb356d0f61db81f5db329bfc9d04671a642489e41e7a53ea588350": {
       "full_hash": "15be4fd2fcfb356d0f61db81f5db329bfc9d04671a642489e41e7a53ea588350",
+      "name": "pegasus",
       "views": {
         "45spVwd8SxmnlUSO": {
           "type": "portrait",
@@ -9798,6 +10038,7 @@
     },
     "52133bd637d8b84422207c232670bb596d9cbad4f4deacdcc370a92d9ec42955": {
       "full_hash": "52133bd637d8b84422207c232670bb596d9cbad4f4deacdcc370a92d9ec42955",
+      "name": "phantom_knight",
       "views": {
         "iOPzvXqATqHXv9ep": {
           "type": "portrait",
@@ -9837,6 +10078,7 @@
     },
     "72d7e94219b8ed928c3473f0c84839d66ace3476d17453ac45e23f25e5586eb3": {
       "full_hash": "72d7e94219b8ed928c3473f0c84839d66ace3476d17453ac45e23f25e5586eb3",
+      "name": "phantom_beast",
       "views": {
         "meLtX0iNHFa5cGKG": {
           "type": "portrait",
@@ -9876,6 +10118,7 @@
     },
     "33a7ef362332ed90cff94c3a0b071dc2f7c5a8099d3031877179f7921a597ec8": {
       "full_hash": "33a7ef362332ed90cff94c3a0b071dc2f7c5a8099d3031877179f7921a597ec8",
+      "name": "phoenix",
       "views": {
         "mgPsmaLsfpuHQXGm": {
           "type": "portrait",
@@ -9913,6 +10156,7 @@
     },
     "5b94d3e70c69fc7a52d0e3bc17ca34e9c83a5466d2841230d6f99f109c21e574": {
       "full_hash": "5b94d3e70c69fc7a52d0e3bc17ca34e9c83a5466d2841230d6f99f109c21e574",
+      "name": "pipefox",
       "views": {
         "wTMPSRwj8AkCSyaF": {
           "type": "portrait",
@@ -9944,6 +10188,7 @@
     },
     "bfd67c05bde87c42efb5202bf878adb214a341cd40505bef437462b253f5536e": {
       "full_hash": "bfd67c05bde87c42efb5202bf878adb214a341cd40505bef437462b253f5536e",
+      "name": "duskwalker_ghost_hunter",
       "views": {
         "yPLlC8QdVa5PBCML": {
           "type": "portrait",
@@ -9982,6 +10227,7 @@
     },
     "65f189725272fe498d76ceebe3f18f4b011b17bb68176d2ac1da6d7ff614c1db": {
       "full_hash": "65f189725272fe498d76ceebe3f18f4b011b17bb68176d2ac1da6d7ff614c1db",
+      "name": "pitborn_adept",
       "views": {
         "eyXGQ0eEqPhIcwRh": {
           "type": "portrait",
@@ -10020,6 +10266,7 @@
     },
     "9d0d861bb2807013573726695818cdec5405d38d73e750cb62b300a0c0957acf": {
       "full_hash": "9d0d861bb2807013573726695818cdec5405d38d73e750cb62b300a0c0957acf",
+      "name": "poltergeist",
       "views": {
         "WYWs252eT7ZtiGAw": {
           "type": "portrait",
@@ -10059,6 +10306,7 @@
     },
     "82e101709b532ad608c402a601ef51afb8e5894672e2c2a4037ee4cf3a3a1abc": {
       "full_hash": "82e101709b532ad608c402a601ef51afb8e5894672e2c2a4037ee4cf3a3a1abc",
+      "name": "poracha",
       "views": {
         "Cso9nDrabXp5iUnR": {
           "type": "portrait",
@@ -10095,6 +10343,7 @@
     },
     "1fade901b9a56bf2101eed6cd24b4b988ca5881cf43ae87783af2dbdcb6a08a8": {
       "full_hash": "1fade901b9a56bf2101eed6cd24b4b988ca5881cf43ae87783af2dbdcb6a08a8",
+      "name": "voidworm",
       "views": {
         "0IanvLTbU70aJ7P7": {
           "type": "portrait",
@@ -10135,6 +10384,7 @@
     },
     "27a2162d45a6046fd2704bc9dcef9821544648a508710d5fa3ab2c8f1a46d408": {
       "full_hash": "27a2162d45a6046fd2704bc9dcef9821544648a508710d5fa3ab2c8f1a46d408",
+      "name": "azuretzi",
       "views": {
         "qEF2xchK6KNbB8rm": {
           "type": "portrait",
@@ -10172,6 +10422,7 @@
     },
     "7aa027c248c1cb576feea4133e4fa36648fdc7a1db6703bd6ad697828b68db44": {
       "full_hash": "7aa027c248c1cb576feea4133e4fa36648fdc7a1db6703bd6ad697828b68db44",
+      "name": "keketar",
       "views": {
         "5O6B82p1uNzcgsDQ": {
           "type": "portrait",
@@ -10209,6 +10460,7 @@
     },
     "36ca454e84b6b20ec916cc140e46138faf3d452e3c6bf2e814655097ba5500af": {
       "full_hash": "36ca454e84b6b20ec916cc140e46138faf3d452e3c6bf2e814655097ba5500af",
+      "name": "nosoi",
       "views": {
         "v18qEjzooest6LpT": {
           "type": "portrait",
@@ -10250,6 +10502,7 @@
     },
     "1914d067332ec09503e4c5c3529aa8eb2661fe59e04982484105d49313adba2b": {
       "full_hash": "1914d067332ec09503e4c5c3529aa8eb2661fe59e04982484105d49313adba2b",
+      "name": "vanth",
       "views": {
         "CruCj7IK77n3Rvzw": {
           "type": "portrait",
@@ -10289,6 +10542,7 @@
     },
     "5c450a5a9617069f4d3efc68dd740661440cab2fcc5abc808b13e2fb448e8ad0": {
       "full_hash": "5c450a5a9617069f4d3efc68dd740661440cab2fcc5abc808b13e2fb448e8ad0",
+      "name": "morrigna",
       "views": {
         "3moggNxJifm9aTn7": {
           "type": "portrait",
@@ -10326,6 +10580,7 @@
     },
     "9b2e1ddc6de3351c1ae075df149e746012304ef9aa0bc58ccaa0ab97d744717f": {
       "full_hash": "9b2e1ddc6de3351c1ae075df149e746012304ef9aa0bc58ccaa0ab97d744717f",
+      "name": "yamaraj",
       "views": {
         "3hezYO48p0WkdiwB": {
           "type": "portrait",
@@ -10363,6 +10618,7 @@
     },
     "3914c803ec7d2e5c6b1e661f01fa57bfe800fb0934edb134ebc28ad74f9395c2": {
       "full_hash": "3914c803ec7d2e5c6b1e661f01fa57bfe800fb0934edb134ebc28ad74f9395c2",
+      "name": "quetzalcoatlus",
       "views": {
         "BKMaWqAt3x4bFbbP": {
           "type": "portrait",
@@ -10399,6 +10655,7 @@
     },
     "43b6559a386705eda21295c9a4d6dcf75f268b7dec004268fea09f89bb9bf806": {
       "full_hash": "43b6559a386705eda21295c9a4d6dcf75f268b7dec004268fea09f89bb9bf806",
+      "name": "pukwudgie",
       "views": {
         "P8r51LU3fRIlAuNn": {
           "type": "portrait",
@@ -10439,6 +10696,7 @@
     },
     "6b093579610dae488db68c7f5d941f48bce48de9937556e43efc312198a80a1c": {
       "full_hash": "6b093579610dae488db68c7f5d941f48bce48de9937556e43efc312198a80a1c",
+      "name": "cythnigot",
       "views": {
         "6F2gZKWoDOO8lcD0": {
           "type": "portrait",
@@ -10481,6 +10739,7 @@
     },
     "9975a65b7d7491a86729b6bd7edd2ba4f403c186663217b368e3b307724254f4": {
       "full_hash": "9975a65b7d7491a86729b6bd7edd2ba4f403c186663217b368e3b307724254f4",
+      "name": "gongorinan",
       "views": {
         "etNc5thxcwrZgokb": {
           "type": "portrait",
@@ -10518,6 +10777,7 @@
     },
     "c70996961c33d2ac7ca69958f94883e239514c34d46bedcfcf4d063351b13935": {
       "full_hash": "c70996961c33d2ac7ca69958f94883e239514c34d46bedcfcf4d063351b13935",
+      "name": "augnagar",
       "views": {
         "76AMpSuwiJ9xln5p": {
           "type": "portrait",
@@ -10555,6 +10815,7 @@
     },
     "eddd2e4b76d025828fb106ebb850841aefc4bc1a42ec16d6dcdd43e3e7b0ae85": {
       "full_hash": "eddd2e4b76d025828fb106ebb850841aefc4bc1a42ec16d6dcdd43e3e7b0ae85",
+      "name": "thulgant",
       "views": {
         "148AVNKazx6exREF": {
           "type": "portrait",
@@ -10592,6 +10853,7 @@
     },
     "809c30e23883023a0af1221d4145fa7a6280cc32e1a1c1a598dc4a71a0433f0a": {
       "full_hash": "809c30e23883023a0af1221d4145fa7a6280cc32e1a1c1a598dc4a71a0433f0a",
+      "name": "quai_dau_to",
       "views": {
         "5jKyCRYkdSoscU1f": {
           "type": "portrait",
@@ -10627,6 +10889,7 @@
     },
     "029d4c34df8122d95b411c808a0f9be67ab34eaa7a19e86b7e8b604694f01252": {
       "full_hash": "029d4c34df8122d95b411c808a0f9be67ab34eaa7a19e86b7e8b604694f01252",
+      "name": "quelaunt",
       "views": {
         "gGIoGwUaOnoCgVtH": {
           "type": "portrait",
@@ -10667,6 +10930,7 @@
     },
     "3a6418a6334faf371f003a8a55bd5098b790eb52d34a7889763822e02d121de7": {
       "full_hash": "3a6418a6334faf371f003a8a55bd5098b790eb52d34a7889763822e02d121de7",
+      "name": "raktavarna",
       "views": {
         "QpI8sYjLIiJvfNLX": {
           "type": "portrait",
@@ -10705,6 +10969,7 @@
     },
     "a2e64dc20c903b9f9d7f7d520d897bc1331ec1a9835764d27dfe235479451b5a": {
       "full_hash": "a2e64dc20c903b9f9d7f7d520d897bc1331ec1a9835764d27dfe235479451b5a",
+      "name": "raja_krodha",
       "views": {
         "aMSOxDKyhf0iuXCh": {
           "type": "portrait",
@@ -10743,6 +11008,7 @@
     },
     "76ca69b60bdf41c2eecc82308da6d7cbcb10958f3e514e2dab098968b8cba23c": {
       "full_hash": "76ca69b60bdf41c2eecc82308da6d7cbcb10958f3e514e2dab098968b8cba23c",
+      "name": "giant_rat",
       "views": {
         "mpWqs6k42WdTYVMR": {
           "type": "portrait",
@@ -10780,6 +11046,7 @@
     },
     "763a5a849e449fe7c7cf2ff03da4758a591313146cad0462941482e947caf83c": {
       "full_hash": "763a5a849e449fe7c7cf2ff03da4758a591313146cad0462941482e947caf83c",
+      "name": "ratfolk_grenadier",
       "views": {
         "yncLujTRvd1tHCOB": {
           "type": "portrait",
@@ -10817,6 +11084,7 @@
     },
     "5f08ca0b218c8039899c825a466716d53ba2fc543fa9a83ee2872ea9ffae4d77": {
       "full_hash": "5f08ca0b218c8039899c825a466716d53ba2fc543fa9a83ee2872ea9ffae4d77",
+      "name": "redcap",
       "views": {
         "SrjFv95hRX3Nwa9w": {
           "type": "portrait",
@@ -10853,6 +11121,7 @@
     },
     "c9d9ddb5cbee4789a9b031b00214de018902096ce0d48d530fb55c8e33fd8f4a": {
       "full_hash": "c9d9ddb5cbee4789a9b031b00214de018902096ce0d48d530fb55c8e33fd8f4a",
+      "name": "reefclaw",
       "views": {
         "nZMF6AdTF2B4siW0": {
           "type": "portrait",
@@ -10892,6 +11161,7 @@
     },
     "219306095631a88ef9be963a1f5e28f4b3eda991252ca6a941f25de6d60de8b2": {
       "full_hash": "219306095631a88ef9be963a1f5e28f4b3eda991252ca6a941f25de6d60de8b2",
+      "name": "revenant",
       "views": {
         "besxQ3cA03xR9JBS": {
           "type": "portrait",
@@ -10928,6 +11198,7 @@
     },
     "8a40baa8a72ee7832b5b25cd96e04e16972f8e0181ce9d174850e28639c1b01f": {
       "full_hash": "8a40baa8a72ee7832b5b25cd96e04e16972f8e0181ce9d174850e28639c1b01f",
+      "name": "woolly_rhinoceros",
       "views": {
         "F4hD1ZbaRmtmEIql": {
           "type": "portrait",
@@ -10964,6 +11235,7 @@
     },
     "e9a8cfd88a7b61e94a23396d1ac8ef1aec9c75fa81c669b63d8d5c017688238e": {
       "full_hash": "e9a8cfd88a7b61e94a23396d1ac8ef1aec9c75fa81c669b63d8d5c017688238e",
+      "name": "roc",
       "views": {
         "HtlD5AJxJqdfb0Sv": {
           "type": "portrait",
@@ -11000,6 +11272,7 @@
     },
     "b255ec570792a30fa16786f2a1bbce434d6ea3ab1e55deaa612517865652e565": {
       "full_hash": "b255ec570792a30fa16786f2a1bbce434d6ea3ab1e55deaa612517865652e565",
+      "name": "sargassum_heap",
       "views": {
         "PTofB3LBdX31PVVu": {
           "type": "portrait",
@@ -11036,6 +11309,7 @@
     },
     "b006b0da122df52e1cb55ec0f9fb4b984f9c626318983afb544b6a51b3573115": {
       "full_hash": "b006b0da122df52e1cb55ec0f9fb4b984f9c626318983afb544b6a51b3573115",
+      "name": "satyr",
       "views": {
         "G1L1fNL89xVlmhMu": {
           "type": "portrait",
@@ -11072,6 +11346,7 @@
     },
     "bc0e06d466e9c9f217dc1f7f34364126af55f28017e638fb3195f28dba1eddb2": {
       "full_hash": "bc0e06d466e9c9f217dc1f7f34364126af55f28017e638fb3195f28dba1eddb2",
+      "name": "scarecrow",
       "views": {
         "Tdhlt1BRE7JSYirK": {
           "type": "portrait",
@@ -11111,6 +11386,7 @@
     },
     "26e2739c6b3a522ffd786322c0418ca42f6a78cca0ddfbf594d1df9e53f9f7be": {
       "full_hash": "26e2739c6b3a522ffd786322c0418ca42f6a78cca0ddfbf594d1df9e53f9f7be",
+      "name": "giant_scorpion",
       "views": {
         "8UGFLj2cYJiCfuBo": {
           "type": "portrait",
@@ -11146,6 +11422,7 @@
     },
     "a6340005ffdeea05f1bb7aefe04cd6f4abefc80cc76495173dbf7e567e494cfa": {
       "full_hash": "a6340005ffdeea05f1bb7aefe04cd6f4abefc80cc76495173dbf7e567e494cfa",
+      "name": "sea_serpent",
       "views": {
         "NAJv4vUzzYJchT1a": {
           "type": "portrait",
@@ -11185,6 +11462,7 @@
     },
     "034901da02e0855ad1e928bd9b89551c1bedba12c328fc303cb7be1e11437fa3": {
       "full_hash": "034901da02e0855ad1e928bd9b89551c1bedba12c328fc303cb7be1e11437fa3",
+      "name": "sedacthy_scout",
       "views": {
         "8C395DB98uattYRD": {
           "type": "portrait",
@@ -11223,6 +11501,7 @@
     },
     "24cd74d6ec356c81f4891d4410cddf760bb291bd1905a15e16fe3cfc1a01dde1": {
       "full_hash": "24cd74d6ec356c81f4891d4410cddf760bb291bd1905a15e16fe3cfc1a01dde1",
+      "name": "zyss_serpentfolk",
       "views": {
         "sxJ70ueQIuveoRCc": {
           "type": "portrait",
@@ -11260,6 +11539,7 @@
     },
     "a862addf045d7f40212b9c1171eb600d9760c806301149ae31748531c69381f6": {
       "full_hash": "a862addf045d7f40212b9c1171eb600d9760c806301149ae31748531c69381f6",
+      "name": "aapoph_serpentfolk",
       "views": {
         "ULxpk0UuBCzXWMXy": {
           "type": "portrait",
@@ -11298,6 +11578,7 @@
     },
     "372fdcb92bae75267c7215e556f2169f27664203c15f4d2172b7ac878bc9d2fb": {
       "full_hash": "372fdcb92bae75267c7215e556f2169f27664203c15f4d2172b7ac878bc9d2fb",
+      "name": "coil_spy",
       "views": {
         "bbtlyxSS6N9S7iXv": {
           "type": "portrait",
@@ -11335,6 +11616,7 @@
     },
     "a372922baf2891593f99360df189b738d90ac1904710890956efa2b973a2c134": {
       "full_hash": "a372922baf2891593f99360df189b738d90ac1904710890956efa2b973a2c134",
+      "name": "bone_prophet",
       "views": {
         "Y9I5Wb0njOYdgJjs": {
           "type": "portrait",
@@ -11372,6 +11654,7 @@
     },
     "3645e11fb6f509e31dbfc9425b593cdee2148a6d4433d3a15cdf525bbef72510": {
       "full_hash": "3645e11fb6f509e31dbfc9425b593cdee2148a6d4433d3a15cdf525bbef72510",
+      "name": "shadow",
       "views": {
         "DlLdjgYRQ80n153h": {
           "type": "portrait",
@@ -11412,6 +11695,7 @@
     },
     "be674f6811d58c275b7a272dc750ae0d1d0b365f22bd6eb150ddb3023ede027c": {
       "full_hash": "be674f6811d58c275b7a272dc750ae0d1d0b365f22bd6eb150ddb3023ede027c",
+      "name": "shining_child",
       "views": {
         "zoXcepFW9JJqYfc0": {
           "type": "portrait",
@@ -11448,6 +11732,7 @@
     },
     "dbfd75c19e6140740078de4f941c529b6046f7ee7c39e508de854463c3c4285f": {
       "full_hash": "dbfd75c19e6140740078de4f941c529b6046f7ee7c39e508de854463c3c4285f",
+      "name": "shuln",
       "views": {
         "67uDvpREkYpgRufO": {
           "type": "portrait",
@@ -11484,6 +11769,7 @@
     },
     "4e433ce0cfa7e60eb135ea0dd38c885f9672979fafd2a9fbc8fc0b23da49703d": {
       "full_hash": "4e433ce0cfa7e60eb135ea0dd38c885f9672979fafd2a9fbc8fc0b23da49703d",
+      "name": "wrathspawn",
       "views": {
         "bRgc6C3wnwYgwSZ9": {
           "type": "portrait",
@@ -11520,6 +11806,7 @@
     },
     "40cd1197556cdd08eddfe4089d4abe9235d2665cb39c81f0c2def5cb68631abe": {
       "full_hash": "40cd1197556cdd08eddfe4089d4abe9235d2665cb39c81f0c2def5cb68631abe",
+      "name": "skeletal_champion",
       "views": {
         "g0PC28yTdoXiGLc3": {
           "type": "portrait",
@@ -11561,6 +11848,7 @@
     },
     "29017939d013102e81cf08215448d4803341bba8ca002489c8b6cbca17648bcb": {
       "full_hash": "29017939d013102e81cf08215448d4803341bba8ca002489c8b6cbca17648bcb",
+      "name": "skeletal_horse",
       "views": {
         "9rZrpq60sFTnPjpn": {
           "type": "portrait",
@@ -11602,6 +11890,7 @@
     },
     "56e8968f25521f189af7f194cecc1e53cc506f33916549ba11c15b0e4f265ce8": {
       "full_hash": "56e8968f25521f189af7f194cecc1e53cc506f33916549ba11c15b0e4f265ce8",
+      "name": "skulltaker",
       "views": {
         "1ZPUDc4YoWdq9fbP": {
           "type": "portrait",
@@ -11638,6 +11927,7 @@
     },
     "ecaa8f14c8518b75617d5ed074560e91ab88b16bb9d2c7401a79259dcc93d808": {
       "full_hash": "ecaa8f14c8518b75617d5ed074560e91ab88b16bb9d2c7401a79259dcc93d808",
+      "name": "slurk",
       "views": {
         "XHPaS4Hz1HfAKEjD": {
           "type": "portrait",
@@ -11674,6 +11964,7 @@
     },
     "6a6aaf71b088e5e184bb5349ea51c1ea764f27b197e941b22728a6b6b050a8e2": {
       "full_hash": "6a6aaf71b088e5e184bb5349ea51c1ea764f27b197e941b22728a6b6b050a8e2",
+      "name": "python",
       "views": {
         "IlSHFNaMJiH7fZmc": {
           "type": "portrait",
@@ -11713,6 +12004,7 @@
     },
     "df84cac17761a4332d66d3e121c033472a38685ba0c264eb8be766016666206e": {
       "full_hash": "df84cac17761a4332d66d3e121c033472a38685ba0c264eb8be766016666206e",
+      "name": "giant_viper",
       "views": {
         "GmlovqsIeisZlX5G": {
           "type": "portrait",
@@ -11750,6 +12042,7 @@
     },
     "6598e04f04619c267458fc66a9c6854cc5a77edbc219c5692594ee4b291234c6": {
       "full_hash": "6598e04f04619c267458fc66a9c6854cc5a77edbc219c5692594ee4b291234c6",
+      "name": "soulbound_doll",
       "views": {
         "0FMK14OgC0KrdA3I": {
           "type": "portrait",
@@ -11791,6 +12084,7 @@
     },
     "fab37b2403f93354c05401c20e38d752b7760cfb3381b8901e707d6ecdfc486f": {
       "full_hash": "fab37b2403f93354c05401c20e38d752b7760cfb3381b8901e707d6ecdfc486f",
+      "name": "sphinx",
       "views": {
         "RJVAbcepl7b8PTTs": {
           "type": "portrait",
@@ -11829,6 +12123,7 @@
     },
     "8ea4a48edaaf2e1c49313e0ff5d855ea43d125f6fa72541fd14f1efa4b6470d8": {
       "full_hash": "8ea4a48edaaf2e1c49313e0ff5d855ea43d125f6fa72541fd14f1efa4b6470d8",
+      "name": "spider_swarm",
       "views": {
         "hLucawvYJePcqhLU": {
           "type": "portrait",
@@ -11864,6 +12159,7 @@
     },
     "08927db6aab6649404dfd3f675697e5871491d6202148311f3404567120dfa6e": {
       "full_hash": "08927db6aab6649404dfd3f675697e5871491d6202148311f3404567120dfa6e",
+      "name": "goliath_spider",
       "views": {
         "bYafEsTssZTOc31u": {
           "type": "portrait",
@@ -11899,6 +12195,7 @@
     },
     "060b7781823d745bd19cd7ca204d9f9b76af53ce69182416624ca46794300a73": {
       "full_hash": "060b7781823d745bd19cd7ca204d9f9b76af53ce69182416624ca46794300a73",
+      "name": "sprite",
       "views": {
         "AyanFGwzQwuTfH5R": {
           "type": "portrait",
@@ -11934,6 +12231,7 @@
     },
     "13db253641ed4515a13db5bf6fd240bec39a7567f370143255e068a94e740a72": {
       "full_hash": "13db253641ed4515a13db5bf6fd240bec39a7567f370143255e068a94e740a72",
+      "name": "draxie",
       "views": {
         "LoJ3TUJ37Gvl2Oyk": {
           "type": "portrait",
@@ -11971,6 +12269,7 @@
     },
     "1f1c1fc0d168aa05e57eb84c5ab2a12fdcd3d8cd383ecffec9f7ce0c5223a45d": {
       "full_hash": "1f1c1fc0d168aa05e57eb84c5ab2a12fdcd3d8cd383ecffec9f7ce0c5223a45d",
+      "name": "stone_bulwark",
       "views": {
         "cqIsOr6Xlq8VMXeW": {
           "type": "portrait",
@@ -12010,6 +12309,7 @@
     },
     "8da92c5da44b8a7a20d2dbbe5773eed5ff53e71e75c5d1f778b7c5ae565bcf6d": {
       "full_hash": "8da92c5da44b8a7a20d2dbbe5773eed5ff53e71e75c5d1f778b7c5ae565bcf6d",
+      "name": "tengu_sneak",
       "views": {
         "M4iPs04iWTLQQJGe": {
           "type": "portrait",
@@ -12046,6 +12346,7 @@
     },
     "4d2a2779ee1a1ab86bd732f18b8c998089992b17618f70e51da11cd2debb358d": {
       "full_hash": "4d2a2779ee1a1ab86bd732f18b8c998089992b17618f70e51da11cd2debb358d",
+      "name": "terotricus",
       "views": {
         "frVpj1vJ8X3RkVPJ": {
           "type": "portrait",
@@ -12083,6 +12384,7 @@
     },
     "b1f27cfcd32d2a10b88620b9f6cff1ab3c7457e831bf5c14fe198c0eeb0b694a": {
       "full_hash": "b1f27cfcd32d2a10b88620b9f6cff1ab3c7457e831bf5c14fe198c0eeb0b694a",
+      "name": "tooth_fairy",
       "views": {
         "CB1yMXRPMvzkde85": {
           "type": "portrait",
@@ -12121,6 +12423,7 @@
     },
     "bfcbdc5b40fa2e6575b8bed5eaf1ffb2593f034acc888c6e27b6ce9b5b74d1ac": {
       "full_hash": "bfcbdc5b40fa2e6575b8bed5eaf1ffb2593f034acc888c6e27b6ce9b5b74d1ac",
+      "name": "treerazer",
       "views": {
         "hBEvE5SeXdsvdR5Z": {
           "type": "portrait",
@@ -12160,6 +12463,7 @@
     },
     "d4a758ba3bbcddda1df84ea87f738e7485a820d689c3927365f4231e54574db9": {
       "full_hash": "d4a758ba3bbcddda1df84ea87f738e7485a820d689c3927365f4231e54574db9",
+      "name": "forest_troll",
       "views": {
         "YcDpWmK4ILe8hEsU": {
           "type": "portrait",
@@ -12199,6 +12503,7 @@
     },
     "60345d6ac17a899e1dddba69816f7ce60401674e4fe0c9aad86a7606b2ec9a7e": {
       "full_hash": "60345d6ac17a899e1dddba69816f7ce60401674e4fe0c9aad86a7606b2ec9a7e",
+      "name": "troll_warleader",
       "views": {
         "NgFJ3k0NAB4OlRRZ": {
           "type": "portrait",
@@ -12237,6 +12542,7 @@
     },
     "6a8701d65068488b973ddb431fee07d2ec2dc71d2a58b1fb192853c13e6dd4c5": {
       "full_hash": "6a8701d65068488b973ddb431fee07d2ec2dc71d2a58b1fb192853c13e6dd4c5",
+      "name": "twigjack",
       "views": {
         "6041FAxkrOJuRxN3": {
           "type": "portrait",
@@ -12276,6 +12582,7 @@
     },
     "4226642a687f7e6f33634da3ef627cf0f99af165e947470498df50283b94c067": {
       "full_hash": "4226642a687f7e6f33634da3ef627cf0f99af165e947470498df50283b94c067",
+      "name": "unicorn",
       "views": {
         "pqIcBhkihWrVTEMq": {
           "type": "portrait",
@@ -12316,6 +12623,7 @@
     },
     "82170337d7cb50e04a91e10089d969336a694a6a9f3267529b9d2db7f3365062": {
       "full_hash": "82170337d7cb50e04a91e10089d969336a694a6a9f3267529b9d2db7f3365062",
+      "name": "vampire_servitor",
       "views": {
         "qf8IKC935HomC2V8": {
           "type": "portrait",
@@ -12354,6 +12662,7 @@
     },
     "0e9f2b409fe54a148a6dcff54700534c65435c555548ea070ab9edc956b8464e": {
       "full_hash": "0e9f2b409fe54a148a6dcff54700534c65435c555548ea070ab9edc956b8464e",
+      "name": "vampire_mastermind",
       "views": {
         "4tob3bs3YMWWJGm9": {
           "type": "portrait",
@@ -12392,6 +12701,7 @@
     },
     "99a5aa293e96413ee21653e5408dde97937c95648e5fe6fc84350fe6204ce6eb": {
       "full_hash": "99a5aa293e96413ee21653e5408dde97937c95648e5fe6fc84350fe6204ce6eb",
+      "name": "vescavor_swarm",
       "views": {
         "0fIIgR6giGXiimPo": {
           "type": "portrait",
@@ -12429,6 +12739,7 @@
     },
     "413c83005af302fa87e59c7de1450a85e1044f5bc6e80fb786fd93ba489ccb73": {
       "full_hash": "413c83005af302fa87e59c7de1450a85e1044f5bc6e80fb786fd93ba489ccb73",
+      "name": "vescavor_queen",
       "views": {
         "iU2JgxNT498B3Ft9": {
           "type": "portrait",
@@ -12465,6 +12776,7 @@
     },
     "467168d56926129826da0bd8d9e5c597e6ce7aa5fd8ae2a2eb8e728f9700ac96": {
       "full_hash": "467168d56926129826da0bd8d9e5c597e6ce7aa5fd8ae2a2eb8e728f9700ac96",
+      "name": "vilderavn",
       "views": {
         "k2UJApWnVM3Jryf7": {
           "type": "portrait",
@@ -12502,6 +12814,7 @@
     },
     "11785a44150e61b8b0b7fb69172f9687667cd2fb85ec50b26be498e6fc61e2e5": {
       "full_hash": "11785a44150e61b8b0b7fb69172f9687667cd2fb85ec50b26be498e6fc61e2e5",
+      "name": "witchwarg",
       "views": {
         "cgblRyfq9poAFlzS": {
           "type": "portrait",
@@ -12538,6 +12851,7 @@
     },
     "56e4dfb1188a6651fc2eeae2a5595ffd529e765271d0ea38af81790b26b1a273": {
       "full_hash": "56e4dfb1188a6651fc2eeae2a5595ffd529e765271d0ea38af81790b26b1a273",
+      "name": "warsworn",
       "views": {
         "1zTWber3UAi9sNZC": {
           "type": "portrait",
@@ -12575,6 +12889,7 @@
     },
     "795270fc79f6fada0bd2f9573c672f0d547e26b47a53b12a080efcfe5220da2e": {
       "full_hash": "795270fc79f6fada0bd2f9573c672f0d547e26b47a53b12a080efcfe5220da2e",
+      "name": "giant_wasp",
       "views": {
         "VYtIbjPAwlXRsefc": {
           "type": "portrait",
@@ -12611,6 +12926,7 @@
     },
     "cbfe0e4efe1ea541fc80cd87b79a5f59c79b598d79ad56354ba8f960f5a58b3b": {
       "full_hash": "cbfe0e4efe1ea541fc80cd87b79a5f59c79b598d79ad56354ba8f960f5a58b3b",
+      "name": "wererat",
       "views": {
         "zdzslZhFNqWWOP17": {
           "type": "portrait",
@@ -12650,6 +12966,7 @@
     },
     "e28d44a02fc676b98b0cca463fcb891f489b90cea43395c8e09517524f03e663": {
       "full_hash": "e28d44a02fc676b98b0cca463fcb891f489b90cea43395c8e09517524f03e663",
+      "name": "werewolf",
       "views": {
         "dbGconQqnHkyPWNv": {
           "type": "portrait",
@@ -12689,6 +13006,7 @@
     },
     "d471e7fa1b4d0f769384037bea3f36253d859473062069e3a6c8f1b707900217": {
       "full_hash": "d471e7fa1b4d0f769384037bea3f36253d859473062069e3a6c8f1b707900217",
+      "name": "werebear",
       "views": {
         "2MwUHMPOjDJiiYe2": {
           "type": "portrait",
@@ -12728,6 +13046,7 @@
     },
     "42d48eb2607e3e72e5fb74c8fbed339068c4be9b81f9510dc853a5433c35c3f6": {
       "full_hash": "42d48eb2607e3e72e5fb74c8fbed339068c4be9b81f9510dc853a5433c35c3f6",
+      "name": "weretiger",
       "views": {
         "umDKPXPH2HgjzOzT": {
           "type": "portrait",
@@ -12768,6 +13087,7 @@
     },
     "9c21dc2cc0facb4a5c46fa478185ea8ef2adbd29d0cde5c3707aac75cc02c37a": {
       "full_hash": "9c21dc2cc0facb4a5c46fa478185ea8ef2adbd29d0cde5c3707aac75cc02c37a",
+      "name": "wight",
       "views": {
         "nDP4vsL15r5NK8qt": {
           "type": "portrait",
@@ -12806,6 +13126,7 @@
     },
     "97c3c23552211e2759e3bfde71169b326886038c0c45da16eff0a3b6c1fe0c8f": {
       "full_hash": "97c3c23552211e2759e3bfde71169b326886038c0c45da16eff0a3b6c1fe0c8f",
+      "name": "will_o_wisp",
       "views": {
         "qdMyCAxEk6U4po3n": {
           "type": "portrait",
@@ -12846,6 +13167,7 @@
     },
     "fb8b4822d963c2a677592574432fb59cdd27f925de9c2e52391265954ed07e88": {
       "full_hash": "fb8b4822d963c2a677592574432fb59cdd27f925de9c2e52391265954ed07e88",
+      "name": "wolf",
       "views": {
         "jccrUK9LGtWj21FP": {
           "type": "portrait",
@@ -12883,6 +13205,7 @@
     },
     "891249f9b6e2fdedb86a8262444ec86e6a2ad6dc519c25062cd005ced40c2335": {
       "full_hash": "891249f9b6e2fdedb86a8262444ec86e6a2ad6dc519c25062cd005ced40c2335",
+      "name": "wraith",
       "views": {
         "LnuzHXeaC1ETWHcs": {
           "type": "portrait",
@@ -12922,6 +13245,7 @@
     },
     "6b27c8c047139f4daacb88347120702955694ee91bd57be9f85848d50666d77f": {
       "full_hash": "6b27c8c047139f4daacb88347120702955694ee91bd57be9f85848d50666d77f",
+      "name": "xulgath_warrior",
       "views": {
         "xumwtg3Q1hnh1pxH": {
           "type": "portrait",
@@ -12959,6 +13283,7 @@
     },
     "7af6e4bf975dae5461f2282103a17636453009988d408e910e14744d097318d4": {
       "full_hash": "7af6e4bf975dae5461f2282103a17636453009988d408e910e14744d097318d4",
+      "name": "xulgath_skulker",
       "views": {
         "65F33nqPswsvfNtr": {
           "type": "portrait",
@@ -12996,6 +13321,7 @@
     },
     "934ad0180fe80940024cead5d0c308a4d4f786174063acd598f279eddd5e0f02": {
       "full_hash": "934ad0180fe80940024cead5d0c308a4d4f786174063acd598f279eddd5e0f02",
+      "name": "yeti",
       "views": {
         "nMlrBXfH5ocgGYLD": {
           "type": "portrait",
@@ -13032,6 +13358,7 @@
     },
     "7b503ead518cfe479228115c9f3249ee363ecb48ec42c583eb4e9c203244ad0e": {
       "full_hash": "7b503ead518cfe479228115c9f3249ee363ecb48ec42c583eb4e9c203244ad0e",
+      "name": "zecui",
       "views": {
         "Diknfew0EsVMOqsB": {
           "type": "portrait",
@@ -13068,6 +13395,7 @@
     },
     "75d49e400f91b451354046cc0bd6f699575422994e920e40633dab6cf624a548": {
       "full_hash": "75d49e400f91b451354046cc0bd6f699575422994e920e40633dab6cf624a548",
+      "name": "zombie_shambler",
       "views": {
         "SQsYhTQ599pGjon7": {
           "type": "portrait",
@@ -13110,6 +13438,7 @@
     },
     "7648e1b80264d00b66af4445f6e1baaffc62cfac954e15abb20bcb3ae8badd3f": {
       "full_hash": "7648e1b80264d00b66af4445f6e1baaffc62cfac954e15abb20bcb3ae8badd3f",
+      "name": "zombie_hulk",
       "views": {
         "qzZe7cQdS4SVTn5c": {
           "type": "portrait",
@@ -13151,6 +13480,7 @@
     },
     "bd39689a032b0bf4323590cb48733fea4862b0f5599e6e7432cca56da2c41a2d": {
       "full_hash": "bd39689a032b0bf4323590cb48733fea4862b0f5599e6e7432cca56da2c41a2d",
+      "name": "greater_nightmare",
       "views": {
         "qGcJcLnV2BHnSpph": {
           "type": "portrait",
@@ -13189,6 +13519,7 @@
     },
     "059092648aa98a5b2dcaed5215513adddaf36b1b857e09553d1fa020fa727a0b": {
       "full_hash": "059092648aa98a5b2dcaed5215513adddaf36b1b857e09553d1fa020fa727a0b",
+      "name": "",
       "views": {
         "YWUXMgFxx51SBDsp": {
           "type": "portrait",
@@ -13227,6 +13558,7 @@
     },
     "4aba3358d755d34aa24eb3aa963ccdae9d23fac2f10d84e2e75aa3da8cfdbfd9": {
       "full_hash": "4aba3358d755d34aa24eb3aa963ccdae9d23fac2f10d84e2e75aa3da8cfdbfd9",
+      "name": "earth_scamp",
       "views": {
         "G5VqWrAh4xWuDaJv": {
           "type": "portrait",
@@ -13264,6 +13596,7 @@
     },
     "78cc2bb39559a0937b448fc9979920af4b749e25ea9e485baba01892c733ed9a": {
       "full_hash": "78cc2bb39559a0937b448fc9979920af4b749e25ea9e485baba01892c733ed9a",
+      "name": "skeletal_giant",
       "views": {
         "LmblhaIGmYKMrgmq": {
           "type": "portrait",
@@ -13304,6 +13637,7 @@
     },
     "d7566d03e5c2fecc4ce62f7678a54496eca63fe246f3cfb0bbab2f5632166336": {
       "full_hash": "d7566d03e5c2fecc4ce62f7678a54496eca63fe246f3cfb0bbab2f5632166336",
+      "name": "",
       "views": {
         "AOlM67sM5xb6FoJJ": {
           "type": "art",
@@ -19430,5 +19764,5 @@
   },
   "scenes": {},
   "schema_version": "1.0.0",
-  "timestamp": 1796406570898
+  "timestamp": 1796668587545
 }
